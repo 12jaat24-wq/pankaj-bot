@@ -2622,5 +2622,1707 @@
       ],
       "answer": 2
     }
+  ],
+  "VIPM_Root_Words": [
+    {
+      "question": "Meaning of prefix 'Mono' (e.g., Monologue, Monarchy)?",
+      "options": [
+        "Two (दो)",
+        "One (एक)",
+        "Three (तीन)",
+        "Many (अनेक)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Uni' (e.g., Uniform, Unilateral)?",
+      "options": [
+        "Four (चार)",
+        "Half (आधा)",
+        "One (एक)",
+        "All (सभी)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Bi' (e.g., Bilingual, Bilateral)?",
+      "options": [
+        "Two (दो)",
+        "One (एक)",
+        "Five (पाँच)",
+        "After (बाद में)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Di' (e.g., Dioxide, Diphthong)?",
+      "options": [
+        "Three (तीन)",
+        "Many (अनेक)",
+        "Before (पहले)",
+        "Two (दो)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Tri' (e.g., Triangle, Trilingual)?",
+      "options": [
+        "Four (चार)",
+        "Three (तीन)",
+        "Five (पाँच)",
+        "Half (आधा)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Quadri' (e.g., Quadrilateral, Quadruped)?",
+      "options": [
+        "Five (पाँच)",
+        "Two (दो)",
+        "Four (चार)",
+        "All (संपूर्ण)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Penta' (e.g., Pentagon, Pentathlon)?",
+      "options": [
+        "Five (पाँच)",
+        "Four (चार)",
+        "Three (तीन)",
+        "Under (नीचे)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Poly' (e.g., Polyglot, Polygamy)?",
+      "options": [
+        "One (एक)",
+        "Half (आधा)",
+        "False (नकली)",
+        "Many (अनेक)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Multi' (e.g., Multilingual, Multinational)?",
+      "options": [
+        "Two (दो)",
+        "Many (अनेक)",
+        "Around (चारों ओर)",
+        "Above (ऊपर)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Omni' (e.g., Omnipotent, Omniscient)?",
+      "options": [
+        "Half (आधा)",
+        "Against (विरोध में)",
+        "All (सर्व / सभी)",
+        "Within (भीतर)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Pan' (e.g., Pandemic, Panacea)?",
+      "options": [
+        "All (संपूर्ण)",
+        "Below Normal (सामान्य से कम)",
+        "Across (पार)",
+        "Backward (पीछे की ओर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Semi' (e.g., Semicircle, Semiconscious)?",
+      "options": [
+        "All (सभी)",
+        "Many (अनेक)",
+        "Good / Well (अच्छा / शुभ)",
+        "Half (आधा)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Anti' (e.g., Antisocial, Antibiotic)?",
+      "options": [
+        "In Favour of (पक्ष में)",
+        "Against (विरोध में)",
+        "Between (बीच में)",
+        "Again / Back (पुनः / वापस)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Pro' (e.g., Pro-democracy, Pro-government)?",
+      "options": [
+        "Against (विरोध में)",
+        "False (नकली)",
+        "In Favour of (पक्ष में)",
+        "Under (नीचे)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Pre' (e.g., Preview, Prehistoric)?",
+      "options": [
+        "Before (पहले)",
+        "After (बाद में)",
+        "Within (भीतर)",
+        "Around (चारों ओर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Post' (e.g., Postgraduate, Postwar)?",
+      "options": [
+        "Before (पहले)",
+        "Between (बीच में)",
+        "Across (पार)",
+        "After (बाद में)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Ante' (e.g., Antenatal, Antecedent)?",
+      "options": [
+        "After (बाद में)",
+        "Before (पूर्व)",
+        "Out / Former (बाहर / पूर्व)",
+        "Excessive (अत्यधिक)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Inter' (e.g., International, Interpersonal)?",
+      "options": [
+        "Within (भीतर)",
+        "Under (नीचे)",
+        "Between (बीच में)",
+        "Above (ऊपर)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Intra' (e.g., Intrastate, Intranet)?",
+      "options": [
+        "Within (भीतर)",
+        "Between (बीच में)",
+        "Across (पार)",
+        "Around (चारों ओर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Trans' (e.g., Transcontinental, Transport)?",
+      "options": [
+        "Within (भीतर)",
+        "Under (नीचे)",
+        "Backward (पीछे की ओर)",
+        "Across (पार)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Sub' (e.g., Submarine, Subordinate)?",
+      "options": [
+        "Above (ऊपर)",
+        "Under (नीचे)",
+        "Excessive (अत्यधिक)",
+        "False (नकली)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Super' (e.g., Superstructure, Supernatural)?",
+      "options": [
+        "Under (नीचे)",
+        "Below Normal (सामान्य से कम)",
+        "Above (ऊपर)",
+        "Again / Back (पुनः / वापस)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Hyper' (e.g., Hyperactive, Hypertension)?",
+      "options": [
+        "Excessive (अत्यधिक)",
+        "Below Normal (सामान्य से कम)",
+        "Half (आधा)",
+        "Good / Well (अच्छा / शुभ)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Hypo' (e.g., Hypothermia, Hypoglycaemia)?",
+      "options": [
+        "Excessive (अत्यधिक)",
+        "Above (ऊपर)",
+        "Across (पार)",
+        "Below Normal (सामान्य से कम)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Ex' (e.g., Export, Ex-president)?",
+      "options": [
+        "Within (भीतर)",
+        "Out / Former (बाहर / पूर्व)",
+        "Around (चारों ओर)",
+        "Between (बीच में)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Circum' (e.g., Circumference, Circumnavigate)?",
+      "options": [
+        "Backward (पीछे की ओर)",
+        "Under (नीचे)",
+        "Around (चारों ओर)",
+        "After (बाद में)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of prefix 'Retro' (e.g., Retrospective, Retroactive)?",
+      "options": [
+        "Backward (पीछे की ओर)",
+        "Across (पार)",
+        "Before (पहले)",
+        "Above (ऊपर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of prefix 'Re' (e.g., Rewrite, Reconsider)?",
+      "options": [
+        "False (नकली)",
+        "Against (विरोध में)",
+        "Out / Former (बाहर / पूर्व)",
+        "Again / Back (पुनः / वापस)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of prefix 'Pseudo' (e.g., Pseudonym, Pseudoscience)?",
+      "options": [
+        "Good / Well (अच्छा / शुभ)",
+        "False (नकली)",
+        "Many (अनेक)",
+        "Excessive (अत्यधिक)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of prefix 'Eu' (e.g., Eulogy, Euphoria)?",
+      "options": [
+        "False (नकली)",
+        "Against (विरोध में)",
+        "Good / Well (अच्छा / शुभ)",
+        "Under (नीचे)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Cide' (e.g., Homicide, Regicide)?",
+      "options": [
+        "Killing (हत्या)",
+        "Birth / Origin (जन्म / उत्पत्ति)",
+        "Sleep (नींद)",
+        "Walk (चलना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Gen' (e.g., Genesis, Generate)?",
+      "options": [
+        "Killing (हत्या)",
+        "Wisdom (बुद्धिमत्ता)",
+        "Marriage (विवाह)",
+        "Birth / Origin (जन्म / उत्पत्ति)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Soph' (e.g., Philosophy, Sophist)?",
+      "options": [
+        "Silent (मौन)",
+        "Wisdom (बुद्धिमत्ता)",
+        "Word (शब्द)",
+        "Power (शक्ति)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Ambul' (e.g., Ambulant, Somnambulist)?",
+      "options": [
+        "Sleep (नींद)",
+        "Speak (बोलना)",
+        "Walk (चलना)",
+        "Eat (खाना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Somn' (e.g., Insomnia, Somnolent)?",
+      "options": [
+        "Sleep (नींद)",
+        "Walk (चलना)",
+        "Short (संक्षिप्त)",
+        "Remember (याद करना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Loqu / Locut' (e.g., Loquacious, Elocution)?",
+      "options": [
+        "Silent (मौन)",
+        "Eat (खाना)",
+        "Power (शक्ति)",
+        "Speak (बोलना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Tac / Tacit' (e.g., Tacit, Taciturn)?",
+      "options": [
+        "Speak (बोलना)",
+        "Silent (मौन)",
+        "Call / Voice (पुकारना / आवाज)",
+        "Know (जानना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Verb' (e.g., Verbal, Verbose)?",
+      "options": [
+        "Short (संक्षिप्त)",
+        "Brother (भाई)",
+        "Word (शब्द)",
+        "Father (पिता)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Voc / Vok' (e.g., Vocal, Invoke)?",
+      "options": [
+        "Call / Voice (पुकारना / आवाज)",
+        "Eat (खाना)",
+        "Silent (मौन)",
+        "Sleep (नींद)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Ed / Es' (e.g., Edible, Comestible)?",
+      "options": [
+        "Walk (चलना)",
+        "Marriage (विवाह)",
+        "Wisdom (बुद्धिमत्ता)",
+        "Eat (खाना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Pot' (e.g., Potent, Omnipotent)?",
+      "options": [
+        "Short (संक्षिप्त)",
+        "Power (शक्ति)",
+        "Feeling / Suffering (भावना / पीड़ा)",
+        "Remember (याद करना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Fict / Fig' (e.g., Fiction, Figment)?",
+      "options": [
+        "Mother (माता)",
+        "Know (जानना)",
+        "Shape / Invent (आकार देना / कल्पना करना)",
+        "Killing (हत्या)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Brev' (e.g., Brevity, Abbreviate)?",
+      "options": [
+        "Short (संक्षिप्त)",
+        "Power (शक्ति)",
+        "Word (शब्द)",
+        "Silent (मौन)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Path' (e.g., Sympathy, Apathy)?",
+      "options": [
+        "Marriage (विवाह)",
+        "Brother (भाई)",
+        "Birth / Origin (जन्म / उत्पत्ति)",
+        "Feeling / Suffering (भावना / पीड़ा)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Matr' (e.g., Matrilineal, Matriarchy)?",
+      "options": [
+        "Father (पिता)",
+        "Mother (माता)",
+        "Brother (भाई)",
+        "Marriage (विवाह)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Patr' (e.g., Paternal, Patriarchy)?",
+      "options": [
+        "Mother (माता)",
+        "Brother (भाई)",
+        "Father (पिता)",
+        "Human (मनुष्य)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Fratr' (e.g., Fraternity, Fratricide)?",
+      "options": [
+        "Brother (भाई)",
+        "Father (पिता)",
+        "Mother (माता)",
+        "Marriage (विवाह)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Gam' (e.g., Monogamy, Bigamy)?",
+      "options": [
+        "Love (प्रेम)",
+        "Hate (घृणा)",
+        "God (ईश्वर)",
+        "Marriage (विवाह)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Gno / Gnos' (e.g., Prognosis, Agnostic)?",
+      "options": [
+        "Remember (याद करना)",
+        "Know (जानना)",
+        "Speak (बोलना)",
+        "Sleep (नींद)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Mem / Memor' (e.g., Memory, Commemorate)?",
+      "options": [
+        "Know (जानना)",
+        "Feeling / Suffering (भावना / पीड़ा)",
+        "Remember (याद करना)",
+        "Short (संक्षिप्त)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Anthrop' (e.g., Anthropology, Philanthropist)?",
+      "options": [
+        "Human (मनुष्य)",
+        "God (ईश्वर)",
+        "Earth (पृथ्वी)",
+        "Time (समय)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Phil' (e.g., Bibliophile, Philanthropy)?",
+      "options": [
+        "Hate (घृणा)",
+        "Fear (भय)",
+        "Book (पुस्तक)",
+        "Love (प्रेम)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Mis' (e.g., Misanthrope, Misogyny)?",
+      "options": [
+        "Love (प्रेम)",
+        "Hate (घृणा)",
+        "God (ईश्वर)",
+        "Mind (मन)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Theo' (e.g., Theology, Atheist)?",
+      "options": [
+        "Human (मनुष्य)",
+        "Life (जीवन)",
+        "God (ईश्वर)",
+        "Time (समय)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Bio' (e.g., Biology, Biography)?",
+      "options": [
+        "Life (जीवन)",
+        "Earth (पृथ्वी)",
+        "Sound (ध्वनि)",
+        "Distant (दूर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Geo' (e.g., Geography, Geology)?",
+      "options": [
+        "Time (समय)",
+        "Life (जीवन)",
+        "Mind (मन)",
+        "Earth (पृथ्वी)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Chron' (e.g., Chronology, Synchronize)?",
+      "options": [
+        "Earth (पृथ्वी)",
+        "Time (समय)",
+        "Measure (मापना)",
+        "Sound (ध्वनि)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Psych' (e.g., Psychology, Psychiatrist)?",
+      "options": [
+        "Book (पुस्तक)",
+        "Self (स्वयं)",
+        "Mind (मन)",
+        "People (जनता)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Log / Logy' (e.g., Sociology, Dialogue)?",
+      "options": [
+        "Word / Study (शब्द / अध्ययन)",
+        "Write / Record (लिखना)",
+        "Sound (ध्वनि)",
+        "Distant (दूर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Graph' (e.g., Autograph, Biography)?",
+      "options": [
+        "Measure (मापना)",
+        "Look / Examine (देखना / परीक्षण करना)",
+        "People (जनता)",
+        "Write / Record (लिखना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Gram' (e.g., Telegram, Monogram)?",
+      "options": [
+        "Sound (ध्वनि)",
+        "Written Record (लिखित अभिलेख)",
+        "Small (छोटा)",
+        "Large (बड़ा)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Phon' (e.g., Telephone, Phonetics)?",
+      "options": [
+        "Distant (दूर)",
+        "Measure (मापना)",
+        "Sound (ध्वनि)",
+        "Self (स्वयं)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Tele' (e.g., Telescope, Television)?",
+      "options": [
+        "Distant (दूर)",
+        "Small (छोटा)",
+        "Large (बड़ा)",
+        "Same (समान)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Scope' (e.g., Microscope, Telescope)?",
+      "options": [
+        "Measure (मापना)",
+        "Sound (ध्वनि)",
+        "Time (समय)",
+        "Look / Examine (देखना / परीक्षण करना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Meter' (e.g., Thermometer, Speedometer)?",
+      "options": [
+        "Look / Examine (देखना / परीक्षण करना)",
+        "Measure (मापना)",
+        "Different (भिन्न)",
+        "Fear (भय)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Micro' (e.g., Microorganism, Microscope)?",
+      "options": [
+        "Large (बड़ा)",
+        "Same (समान)",
+        "Small (छोटा)",
+        "Self (स्वयं)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Macro' (e.g., Macroeconomics, Macrocosm)?",
+      "options": [
+        "Large (बड़ा)",
+        "Small (छोटा)",
+        "People (जनता)",
+        "Book (पुस्तक)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Dem' (e.g., Democracy, Demography)?",
+      "options": [
+        "Rule (शासन)",
+        "Self (स्वयं)",
+        "Opinion / Belief (मत / विश्वास)",
+        "People (जनता)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Cracy' (e.g., Democracy, Autocracy)?",
+      "options": [
+        "People (जनता)",
+        "Rule (शासन)",
+        "Woman (स्त्री)",
+        "Man (पुरुष)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Arch' (e.g., Monarchy, Patriarch)?",
+      "options": [
+        "Child (बच्चा)",
+        "Book (पुस्तक)",
+        "Rule / Chief (शासन / प्रमुख)",
+        "Fear (भय)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Auto' (e.g., Autobiography, Automatic)?",
+      "options": [
+        "Self (स्वयं)",
+        "Different (भिन्न)",
+        "Same (समान)",
+        "Obsession / Madness (सनक / उन्माद)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Hetero' (e.g., Heterogeneous, Heterodox)?",
+      "options": [
+        "Same (समान)",
+        "Self (स्वयं)",
+        "Book (पुस्तक)",
+        "Different (भिन्न)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Homo' (e.g., Homogeneous, Homophone)?",
+      "options": [
+        "Different (भिन्न)",
+        "Same (समान)",
+        "People (जनता)",
+        "Opinion / Belief (मत / विश्वास)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Biblio' (e.g., Bibliophile, Bibliography)?",
+      "options": [
+        "Fear (भय)",
+        "Woman (स्त्री)",
+        "Book (पुस्तक)",
+        "Man (पुरुष)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Phobia' (e.g., Hydrophobia, Claustrophobia)?",
+      "options": [
+        "Fear (भय)",
+        "Obsession / Madness (सनक / उन्माद)",
+        "Love (प्रेम)",
+        "Hate (घृणा)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Mania' (e.g., Bibliomania, Kleptomania)?",
+      "options": [
+        "Fear (भय)",
+        "Child (बच्चा)",
+        "Book (पुस्तक)",
+        "Obsession / Madness (सनक / उन्माद)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Gyn' (e.g., Misogyny, Gynaecology)?",
+      "options": [
+        "Man (पुरुष)",
+        "Woman (स्त्री)",
+        "Child (बच्चा)",
+        "Human (मनुष्य)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Andr' (e.g., Androgen, Misandry)?",
+      "options": [
+        "Woman (स्त्री)",
+        "Child (बच्चा)",
+        "Man (पुरुष)",
+        "God (ईश्वर)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Ped / Paed' (e.g., Paediatrician, Pedagogy)?",
+      "options": [
+        "Child (बच्चा)",
+        "Woman (स्त्री)",
+        "Man (पुरुष)",
+        "Opinion / Belief (मत / विश्वास)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Dox' (e.g., Orthodox, Paradox)?",
+      "options": [
+        "Self (स्वयं)",
+        "Different (भिन्न)",
+        "Fear (भय)",
+        "Opinion / Belief (मत / विश्वास)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Bene' (e.g., Benefit, Benevolent)?",
+      "options": [
+        "Bad / Evil (बुरा)",
+        "Good / Well (अच्छा / भला)",
+        "War (युद्ध)",
+        "Peace (शांति)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Mal' (e.g., Malpractice, Malevolent)?",
+      "options": [
+        "Good (अच्छा)",
+        "Strong (मजबूत)",
+        "Bad / Evil (बुरा)",
+        "True (सत्य)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Bon' (e.g., Bonus, Bona fide)?",
+      "options": [
+        "Good (अच्छा)",
+        "Bad / Evil (बुरा)",
+        "False (असत्य)",
+        "Heavy (भारी / गंभीर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Bell' (e.g., Belligerent, Rebellion)?",
+      "options": [
+        "Peace (शांति)",
+        "Sweet (मधुर)",
+        "New (नया)",
+        "War (युद्ध)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Pac' (e.g., Pacify, Pacifist)?",
+      "options": [
+        "War (युद्ध)",
+        "Peace (शांति)",
+        "Sharp (तीखा)",
+        "Old (वृद्ध)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Fort' (e.g., Fortitude, Fortify)?",
+      "options": [
+        "Weak (कमजोर)",
+        "Small / Less (छोटा / कम)",
+        "Strong (मजबूत)",
+        "Death (मृत्यु)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Val' (e.g., Valiant, Valid)?",
+      "options": [
+        "Strength / Worth (शक्ति / मूल्य)",
+        "Peace (शांति)",
+        "Light (प्रकाश)",
+        "Clear (स्पष्ट)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Magn' (e.g., Magnificent, Magnify)?",
+      "options": [
+        "Small / Less (छोटा / कम)",
+        "Equal (समान)",
+        "Sacred (पवित्र)",
+        "Great / Large (महान / विशाल)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Min' (e.g., Minimum, Minor)?",
+      "options": [
+        "Greatest (अधिकतम)",
+        "Small / Less (छोटा / कम)",
+        "Great / Large (महान / विशाल)",
+        "Law (कानून)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Max' (e.g., Maximum, Maximize)?",
+      "options": [
+        "Small / Less (छोटा / कम)",
+        "Equal (समान)",
+        "Greatest (अधिकतम)",
+        "True (सत्य)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Equ' (e.g., Equilibrium, Equality)?",
+      "options": [
+        "Equal (समान)",
+        "Greatest (अधिकतम)",
+        "False (असत्य)",
+        "Hard / Last (कठोर / टिकना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Ver' (e.g., Verify, Veracity)?",
+      "options": [
+        "False (असत्य)",
+        "Faith / Trust (विश्वास)",
+        "New (नया)",
+        "True (सत्य)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Fals' (e.g., Falsify, Falsehood)?",
+      "options": [
+        "True (सत्य)",
+        "False (असत्य)",
+        "Sacred (पवित्र)",
+        "Clear (स्पष्ट)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Fid' (e.g., Fidelity, Confident)?",
+      "options": [
+        "Law (कानून)",
+        "Straight / Right (सीधा / सही)",
+        "Faith / Trust (विश्वास)",
+        "War (युद्ध)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Just / Jur' (e.g., Justice, Jurisdiction)?",
+      "options": [
+        "Law / Right (न्याय / कानून)",
+        "Sacred (पवित्र)",
+        "Light (प्रकाश)",
+        "Old (वृद्ध)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Leg' (e.g., Legal, Legislation)?",
+      "options": [
+        "True (सत्य)",
+        "Heavy (भारी / गंभीर)",
+        "Sweet (मधुर)",
+        "Law (कानून)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Rect' (e.g., Rectify, Correct)?",
+      "options": [
+        "Sharp (तीखा)",
+        "Straight / Right (सीधा / सही)",
+        "Death (मृत्यु)",
+        "Life (जीवन)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Sanct' (e.g., Sanctity, Sanctuary)?",
+      "options": [
+        "Clear (स्पष्ट)",
+        "New (नया)",
+        "Sacred (पवित्र)",
+        "Hard / Last (कठोर / टिकना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Sacr' (e.g., Sacred, Sacrifice)?",
+      "options": [
+        "Sacred (पवित्र)",
+        "Light (प्रकाश)",
+        "Old (वृद्ध)",
+        "False (असत्य)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Luc' (e.g., Lucid, Translucent)?",
+      "options": [
+        "Heavy (भारी / गंभीर)",
+        "Sweet (मधुर)",
+        "Sharp (तीखा)",
+        "Light (प्रकाश)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Clar' (e.g., Clarify, Declaration)?",
+      "options": [
+        "Strong (मजबूत)",
+        "Clear (स्पष्ट)",
+        "Peace (शांति)",
+        "Death (मृत्यु)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Nov' (e.g., Novel, Innovation)?",
+      "options": [
+        "Old (वृद्ध)",
+        "Life (जीवन)",
+        "New (नया)",
+        "Equal (समान)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Sen' (e.g., Senior, Senile)?",
+      "options": [
+        "Old (वृद्ध)",
+        "New (नया)",
+        "Sacred (पवित्र)",
+        "Clear (स्पष्ट)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Mort' (e.g., Mortal, Immortal)?",
+      "options": [
+        "Life (जीवन)",
+        "Hard / Last (कठोर / टिकना)",
+        "Light / Raise (हल्का / उठाना)",
+        "Death (मृत्यु)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Viv / Vit' (e.g., Revive, Vitality)?",
+      "options": [
+        "Death (मृत्यु)",
+        "Life (जीवन)",
+        "Sharp (तीखा)",
+        "Sweet (मधुर)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Dur' (e.g., Durable, Endure)?",
+      "options": [
+        "Heavy (भारी / गंभीर)",
+        "Light / Raise (हल्का / उठाना)",
+        "Hard / Last (कठोर / टिकना)",
+        "New (नया)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Grav' (e.g., Gravity, Grave)?",
+      "options": [
+        "Heavy (भारी / गंभीर)",
+        "Light / Raise (हल्का / उठाना)",
+        "Sweet (मधुर)",
+        "Old (वृद्ध)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Lev' (e.g., Levity, Elevate)?",
+      "options": [
+        "Heavy (भारी / गंभीर)",
+        "Sharp (तीखा)",
+        "Hard / Last (कठोर / टिकना)",
+        "Light / Raise (हल्का / उठाना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Acer / Acr' (e.g., Acrid, Acrimony)?",
+      "options": [
+        "Sweet (मधुर)",
+        "Sharp (तीखा)",
+        "Death (मृत्यु)",
+        "Equal (समान)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Dulc' (e.g., Dulcet, Dulcify)?",
+      "options": [
+        "Sharp (तीखा)",
+        "Heavy (भारी / गंभीर)",
+        "Sweet (मधुर)",
+        "Hard / Last (कठोर / टिकना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Aqua' (e.g., Aquarium, Aquatic)?",
+      "options": [
+        "Water (जल)",
+        "Fire (अग्नि)",
+        "Air (वायु)",
+        "Sun (सूर्य)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Hydro' (e.g., Hydroelectric, Hydrology)?",
+      "options": [
+        "Heat (ऊष्मा)",
+        "Cold (शीत)",
+        "Star (तारा)",
+        "Water (जल)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Pyr' (e.g., Pyromania, Pyrotechnics)?",
+      "options": [
+        "Water (जल)",
+        "Fire (अग्नि)",
+        "Moon (चंद्रमा)",
+        "Sea (समुद्र)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Ign' (e.g., Ignite, Ignition)?",
+      "options": [
+        "Cold (शीत)",
+        "Air (वायु)",
+        "Fire (अग्नि)",
+        "Tree (वृक्ष)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Therm' (e.g., Thermal, Thermometer)?",
+      "options": [
+        "Heat (ऊष्मा)",
+        "Cold (शीत)",
+        "Water (जल)",
+        "Bone (हड्डी)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Cryo' (e.g., Cryogenic, Cryotherapy)?",
+      "options": [
+        "Heat (ऊष्मा)",
+        "Fire (अग्नि)",
+        "Star (तारा)",
+        "Cold (शीत)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Astro' (e.g., Astronomy, Astrology)?",
+      "options": [
+        "Sun (सूर्य)",
+        "Star (तारा)",
+        "Moon (चंद्रमा)",
+        "Earth / Land (भूमि)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Sol' (e.g., Solar, Solstice)?",
+      "options": [
+        "Moon (चंद्रमा)",
+        "Star (तारा)",
+        "Sun (सूर्य)",
+        "Sea (समुद्र)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Lun' (e.g., Lunar, Lunation)?",
+      "options": [
+        "Moon (चंद्रमा)",
+        "Sun (सूर्य)",
+        "Air (वायु)",
+        "Flower (पुष्प)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Terr' (e.g., Territory, Terrestrial)?",
+      "options": [
+        "Sea (समुद्र)",
+        "Air (वायु)",
+        "Plant (वनस्पति)",
+        "Earth / Land (भूमि)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Mar' (e.g., Marine, Maritime)?",
+      "options": [
+        "Earth / Land (भूमि)",
+        "Sea (समुद्र)",
+        "Tree (वृक्ष)",
+        "Animal (पशु)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Aer' (e.g., Aeroplane, Aerodynamics)?",
+      "options": [
+        "Water (जल)",
+        "Fire (अग्नि)",
+        "Air (वायु)",
+        "Flesh (मांस)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Flor' (e.g., Floral, Florist)?",
+      "options": [
+        "Flower (पुष्प)",
+        "Plant (वनस्पति)",
+        "Tree (वृक्ष)",
+        "Tooth (दाँत)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Herb' (e.g., Herbal, Herbivore)?",
+      "options": [
+        "Flower (पुष्प)",
+        "Animal (पशु)",
+        "Tree (वृक्ष)",
+        "Plant (वनस्पति)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Arbor' (e.g., Arboriculture, Arboreal)?",
+      "options": [
+        "Plant (वनस्पति)",
+        "Tree (वृक्ष)",
+        "Flower (पुष्प)",
+        "Skin (त्वचा)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Zoo' (e.g., Zoology, Zoophobia)?",
+      "options": [
+        "Flesh (मांस)",
+        "Plant (वनस्पति)",
+        "Animal (पशु)",
+        "Heart (हृदय)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Carn' (e.g., Carnivore, Carnal)?",
+      "options": [
+        "Flesh (मांस)",
+        "Eat / Devour (खाना)",
+        "Bone (हड्डी)",
+        "Blood (रक्त)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Vor' (e.g., Omnivore, Carnivore)?",
+      "options": [
+        "Flesh (मांस)",
+        "Animal (पशु)",
+        "Nerve (तंत्रिका)",
+        "Eat / Devour (खाना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Dent' (e.g., Dentist, Dental)?",
+      "options": [
+        "Skin (त्वचा)",
+        "Tooth (दाँत)",
+        "Bone (हड्डी)",
+        "Head (सिर)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Derm' (e.g., Dermatology, Epidermis)?",
+      "options": [
+        "Tooth (दाँत)",
+        "Heart (हृदय)",
+        "Skin (त्वचा)",
+        "Eye (आँख)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Cardi' (e.g., Cardiology, Cardiovascular)?",
+      "options": [
+        "Heart (हृदय)",
+        "Nerve (तंत्रिका)",
+        "Blood (रक्त)",
+        "Body (शरीर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Neur' (e.g., Neurology, Neuroscience)?",
+      "options": [
+        "Heart (हृदय)",
+        "Bone (हड्डी)",
+        "Hand (हाथ)",
+        "Nerve (तंत्रिका)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Osteo' (e.g., Osteology, Osteoporosis)?",
+      "options": [
+        "Blood (रक्त)",
+        "Bone (हड्डी)",
+        "Foot (पैर)",
+        "Head (सिर)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Haem / Hem' (e.g., Haemoglobin, Haemophilia)?",
+      "options": [
+        "Heart (हृदय)",
+        "Skin (त्वचा)",
+        "Blood (रक्त)",
+        "Eye (आँख)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Cephal' (e.g., Cephalic, Cephalopod)?",
+      "options": [
+        "Head (सिर)",
+        "Hand (हाथ)",
+        "Foot (पैर)",
+        "Body (शरीर)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Ophthalm' (e.g., Ophthalmology, Ophthalmoscope)?",
+      "options": [
+        "Tooth (दाँत)",
+        "Skin (त्वचा)",
+        "Head (सिर)",
+        "Eye (आँख)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Manu' (e.g., Manual, Manuscript)?",
+      "options": [
+        "Foot (पैर)",
+        "Hand (हाथ)",
+        "Body (शरीर)",
+        "Head (सिर)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Ped / Pod' (e.g., Pedestrian, Podiatry)?",
+      "options": [
+        "Hand (हाथ)",
+        "Eye (आँख)",
+        "Foot (पैर)",
+        "Bone (हड्डी)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Corp' (e.g., Corpse, Corporal)?",
+      "options": [
+        "Body (शरीर)",
+        "Life / Spirit (जीवन / आत्मा)",
+        "Blood (रक्त)",
+        "Heart (हृदय)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Anim' (e.g., Animate, Animation)?",
+      "options": [
+        "Body (शरीर)",
+        "Head (सिर)",
+        "Nerve (तंत्रिका)",
+        "Life / Spirit (जीवन / आत्मा)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Ag / Act' (e.g., Action, Agent)?",
+      "options": [
+        "Send (भेजना)",
+        "Do (करना)",
+        "Throw (फेंकना)",
+        "Hear (सुनना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Fac / Fect' (e.g., Factory, Manufacture)?",
+      "options": [
+        "Lead (नेतृत्व करना / ले जाना)",
+        "Carry (ले जाना)",
+        "Make / Do (बनाना / करना)",
+        "Say (कहना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Duct / Duc' (e.g., Conduct, Introduce)?",
+      "options": [
+        "Lead (नेतृत्व करना / ले जाना)",
+        "Send (भेजना)",
+        "Throw (फेंकना)",
+        "Cut (काटना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Port' (e.g., Transport, Import)?",
+      "options": [
+        "Send (भेजना)",
+        "Build (निर्माण करना)",
+        "Pull / Draw (खींचना)",
+        "Carry (ले जाना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Mit / Miss' (e.g., Transmit, Mission)?",
+      "options": [
+        "Throw (फेंकना)",
+        "Send (भेजना)",
+        "Run (दौड़ना)",
+        "Come (आना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Ject' (e.g., Reject, Eject)?",
+      "options": [
+        "Send (भेजना)",
+        "Hold (पकड़ना / बनाए रखना)",
+        "Throw (फेंकना)",
+        "Put / Place (रखना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Spect' (e.g., Inspect, Spectator)?",
+      "options": [
+        "Look (देखना)",
+        "Hear (सुनना)",
+        "Say (कहना)",
+        "Write (लिखना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Vid / Vis' (e.g., Video, Vision)?",
+      "options": [
+        "Hear (सुनना)",
+        "Believe (विश्वास करना)",
+        "Run (दौड़ना)",
+        "See (देखना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Aud' (e.g., Audience, Audible)?",
+      "options": [
+        "See (देखना)",
+        "Hear (सुनना)",
+        "Say (कहना)",
+        "Come (आना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Dic / Dict' (e.g., Dictate, Predict)?",
+      "options": [
+        "Write (लिखना)",
+        "Hear (सुनना)",
+        "Say (कहना)",
+        "Believe (विश्वास करना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Scrib / Script' (e.g., Describe, Manuscript)?",
+      "options": [
+        "Write (लिखना)",
+        "Say (कहना)",
+        "Look (देखना)",
+        "Cut (काटना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Cred' (e.g., Credible, Incredible)?",
+      "options": [
+        "Know (जानना)",
+        "Come (आना)",
+        "Run (दौड़ना)",
+        "Believe (विश्वास करना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Cogn' (e.g., Recognize, Cognition)?",
+      "options": [
+        "Believe (विश्वास करना)",
+        "Know (जानना)",
+        "Move (गति करना)",
+        "Build (निर्माण करना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Sci' (e.g., Science, Omniscient)?",
+      "options": [
+        "Look (देखना)",
+        "Pull / Draw (खींचना)",
+        "Know (जानना)",
+        "Bend (मोड़ना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Ven / Vent' (e.g., Convene, Advent)?",
+      "options": [
+        "Come (आना)",
+        "Run (दौड़ना)",
+        "Throw (फेंकना)",
+        "Send (भेजना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Curr / Curs' (e.g., Current, Cursive)?",
+      "options": [
+        "Come (आना)",
+        "Hold (पकड़ना / बनाए रखना)",
+        "Cut (काटना)",
+        "Run (दौड़ना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Grad / Gress' (e.g., Graduate, Progress)?",
+      "options": [
+        "Run (दौड़ना)",
+        "Step / Go (आगे बढ़ना)",
+        "Pull / Draw (खींचना)",
+        "Put / Place (रखना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Mot / Mov' (e.g., Motion, Movement)?",
+      "options": [
+        "Fold (मोड़ना)",
+        "Break (तोड़ना)",
+        "Move (गति करना)",
+        "Write (लिखना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Tract' (e.g., Attract, Extract)?",
+      "options": [
+        "Pull / Draw (खींचना)",
+        "Bend (मोड़ना)",
+        "Take / Seize (लेना / पकड़ना)",
+        "Build (निर्माण करना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Flect / Flex' (e.g., Reflect, Flexible)?",
+      "options": [
+        "Pull / Draw (खींचना)",
+        "Break (टूटना)",
+        "Cut (काटना)",
+        "Bend (मोड़ना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Cap / Cept' (e.g., Capture, Accept)?",
+      "options": [
+        "Send (भेजना)",
+        "Take / Seize (लेना / पकड़ना)",
+        "Put / Place (रखना)",
+        "Hear (सुनना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Ten / Tain' (e.g., Retain, Contain)?",
+      "options": [
+        "Throw (फेंकना)",
+        "Break (तोड़ना)",
+        "Hold (पकड़ना / बनाए रखना)",
+        "Come (आना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Plic / Plex' (e.g., Complicate, Complex)?",
+      "options": [
+        "Fold (मोड़ना)",
+        "Cut (काटना)",
+        "Build (निर्माण करना)",
+        "Say (कहना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Fract / Frag' (e.g., Fracture, Fragment)?",
+      "options": [
+        "Hold (पकड़ना / बनाए रखना)",
+        "Bend (मोड़ना)",
+        "Put / Place (रखना)",
+        "Break (तोड़ना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Rupt' (e.g., Interrupt, Erupt)?",
+      "options": [
+        "Cut (काटना)",
+        "Break (टूटना)",
+        "Pull / Draw (खींचना)",
+        "Lead (नेतृत्व करना / ले जाना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Sect' (e.g., Section, Dissect)?",
+      "options": [
+        "Break (तोड़ना)",
+        "Fold (मोड़ना)",
+        "Cut (काटना)",
+        "Believe (विश्वास करना)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Meaning of root 'Ced / Cess' (e.g., Recede, Proceed)?",
+      "options": [
+        "Go / Yield (जाना / मार्ग देना)",
+        "Hold (पकड़ना / बनाए रखना)",
+        "Hear (सुनना)",
+        "Write (लिखना)"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Meaning of root 'Pon / Posit' (e.g., Position, Deposit)?",
+      "options": [
+        "Take / Seize (लेना / पकड़ना)",
+        "Throw (फेंकना)",
+        "Run (दौड़ना)",
+        "Put / Place (रखना)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Meaning of root 'Fer' (e.g., Transfer, Refer)?",
+      "options": [
+        "Build (निर्माण करना)",
+        "Bear / Carry (वहन करना)",
+        "Cut (काटना)",
+        "Look (देखना)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Meaning of root 'Struct' (e.g., Construct, Structure)?",
+      "options": [
+        "Break (तोड़ना)",
+        "Put / Place (रखना)",
+        "Build (निर्माण करना)",
+        "Pull / Draw (खींचना)"
+      ],
+      "answer": 2
+    }
   ]
 }
