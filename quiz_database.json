@@ -1120,5 +1120,1507 @@
       ],
       "answer": 3
     }
+  ],
+  "VIPM_Glossary_PYQ": [
+    {
+      "question": "Hindi meaning of 'Circular'?",
+      "options": [
+        "अनुस्मारक",
+        "परिपत्र",
+        "ज्ञापन",
+        "अधिसूचना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Reminder'?",
+      "options": [
+        "परिपत्र",
+        "अधिसूचना",
+        "अनुस्मारक",
+        "सूचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Demi-official Letter'?",
+      "options": [
+        "अर्धशासकीय पत्र",
+        "शासकीय पत्र",
+        "कार्यालय आदेश",
+        "कार्यालय ज्ञापन"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Official Letter'?",
+      "options": [
+        "अर्धशासकीय पत्र",
+        "कार्यालय ज्ञापन",
+        "निविदा सूचना",
+        "शासकीय पत्र"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Memorandum'?",
+      "options": [
+        "कार्यालय ज्ञापन",
+        "ज्ञापन",
+        "संकल्प",
+        "प्रतिवेदन"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Office Memorandum'?",
+      "options": [
+        "ज्ञापन",
+        "कार्यालय आदेश",
+        "कार्यालय ज्ञापन",
+        "शासकीय पत्र"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Office Order'?",
+      "options": [
+        "कार्यालय आदेश",
+        "कार्यालय ज्ञापन",
+        "अधिसूचना",
+        "पृष्ठांकन"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Notification'?",
+      "options": [
+        "सूचना",
+        "निविदा सूचना",
+        "विज्ञापन",
+        "अधिसूचना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Notice'?",
+      "options": [
+        "अधिसूचना",
+        "सूचना",
+        "निविदा सूचना",
+        "पावती"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Press Note'?",
+      "options": [
+        "प्रेस विज्ञप्ति",
+        "विज्ञापन",
+        "प्रेस टिप्पणी",
+        "प्रतिवेदन"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Press Release'?",
+      "options": [
+        "प्रेस विज्ञप्ति",
+        "प्रेस टिप्पणी",
+        "संकल्प",
+        "अध्यादेश"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Resolution'?",
+      "options": [
+        "प्रतिवेदन",
+        "संशोधन",
+        "अध्यादेश",
+        "संकल्प"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Endorsement'?",
+      "options": [
+        "पावती",
+        "पृष्ठांकन",
+        "याचिका",
+        "ज्ञापन"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Tender Notice'?",
+      "options": [
+        "विज्ञापन",
+        "सूचना",
+        "निविदा सूचना",
+        "अधिसूचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Advertisement'?",
+      "options": [
+        "विज्ञापन",
+        "निविदा सूचना",
+        "प्रेस विज्ञप्ति",
+        "प्रतिवेदन"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Report'?",
+      "options": [
+        "संकल्प",
+        "याचिका",
+        "पृष्ठांकन",
+        "प्रतिवेदन"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Ordinance'?",
+      "options": [
+        "संशोधन",
+        "अध्यादेश",
+        "प्रावधान",
+        "पुनरीक्षण"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Acknowledgement'?",
+      "options": [
+        "पृष्ठांकन",
+        "याचिका",
+        "पावती",
+        "शिकायत"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Petition'?",
+      "options": [
+        "याचिका",
+        "पावती",
+        "शिकायत",
+        "निवारण"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Revision'?",
+      "options": [
+        "संशोधन",
+        "निवारण",
+        "विसंगति",
+        "पुनरीक्षण"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Amendment'?",
+      "options": [
+        "पुनरीक्षण",
+        "संशोधन",
+        "अध्यादेश",
+        "विनियमन"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Redressal'?",
+      "options": [
+        "शिकायत",
+        "छूट",
+        "निवारण",
+        "शिथिलीकरण"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Grievance'?",
+      "options": [
+        "शिकायत",
+        "निवारण",
+        "विसंगति",
+        "अनियमितता"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Exemption'?",
+      "options": [
+        "शिथिलीकरण",
+        "प्रावधान",
+        "प्रतिबंध",
+        "छूट"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Relaxation'?",
+      "options": [
+        "छूट",
+        "शिथिलीकरण",
+        "प्रक्रिया",
+        "विनियमन"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Provision'?",
+      "options": [
+        "प्रतिबंध",
+        "विनियमन",
+        "प्रावधान",
+        "प्रक्रिया"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Prohibition' (General/Administrative term)?",
+      "options": [
+        "निषेध",
+        "प्रतिबंध",
+        "विनियमन",
+        "छूट"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Restriction'?",
+      "options": [
+        "प्रावधान",
+        "प्रक्रिया",
+        "निषेध",
+        "प्रतिबंध"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Regulation'?",
+      "options": [
+        "प्रक्रिया",
+        "विनियमन",
+        "प्रावधान",
+        "अनियमितता"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Procedure'?",
+      "options": [
+        "विनियमन",
+        "प्रावधान",
+        "प्रक्रिया",
+        "विसंगति"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Protocol'?",
+      "options": [
+        "प्रोटोकॉल / शिष्टाचार",
+        "प्रक्रिया",
+        "पृष्ठांकन",
+        "विसंगति"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Discrepancy'?",
+      "options": [
+        "अनियमितता",
+        "शिकायत",
+        "निवारण",
+        "विसंगति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Irregularity'?",
+      "options": [
+        "विसंगति",
+        "अनियमितता",
+        "प्रतिबंध",
+        "शिथिलीकरण"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Recruitment'?",
+      "options": [
+        "नियुक्ति",
+        "प्रतिनियुक्ति",
+        "भर्ती",
+        "परिवीक्षा"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Appointment'?",
+      "options": [
+        "नियुक्ति",
+        "भर्ती",
+        "पदोन्नति",
+        "स्थानांतरण"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Deputation'?",
+      "options": [
+        "नियुक्ति",
+        "पदावनति",
+        "कार्यकाल",
+        "प्रतिनियुक्ति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Probation'?",
+      "options": [
+        "परिवीक्षाधीन कर्मचारी",
+        "परिवीक्षा",
+        "कार्यकाल",
+        "पदोन्नति"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Probationer'?",
+      "options": [
+        "परिवीक्षा",
+        "प्रतिनियुक्ति",
+        "परिवीक्षाधीन कर्मचारी",
+        "कार्यकाल"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Tenure'?",
+      "options": [
+        "कार्यकाल",
+        "पदोन्नति",
+        "स्थानांतरण",
+        "परिवीक्षा"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Promotion'?",
+      "options": [
+        "पदावनति",
+        "नियुक्ति",
+        "स्थानांतरण",
+        "पदोन्नति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Demotion'?",
+      "options": [
+        "पदोन्नति",
+        "पदावनति",
+        "प्रतिनियुक्ति",
+        "कार्यकाल"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Transfer'?",
+      "options": [
+        "प्रतिनियुक्ति",
+        "नियुक्ति",
+        "स्थानांतरण",
+        "पदावनति"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Earned Leave'?",
+      "options": [
+        "अर्जित अवकाश",
+        "आकस्मिक अवकाश",
+        "महँगाई भत्ता",
+        "उपदान"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Casual Leave'?",
+      "options": [
+        "अर्जित अवकाश",
+        "आकस्मिकता निधि",
+        "मानदेय",
+        "आकस्मिक अवकाश"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Revenue'?",
+      "options": [
+        "व्यय",
+        "राजस्व",
+        "विनियोग",
+        "आवंटन"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Expenditure'?",
+      "options": [
+        "राजस्व",
+        "बकाया",
+        "व्यय",
+        "अग्रिम"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Appropriation'?",
+      "options": [
+        "विनियोग",
+        "आवंटन",
+        "व्यय",
+        "तुलनपत्र"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Allocation'?",
+      "options": [
+        "विनियोग",
+        "राजस्व",
+        "लेखा",
+        "आवंटन"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Audit'?",
+      "options": [
+        "लेखापरीक्षक",
+        "लेखापरीक्षा",
+        "लेखा",
+        "तुलनपत्र"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Auditor'?",
+      "options": [
+        "लेखापरीक्षा",
+        "लेखा",
+        "लेखापरीक्षक",
+        "देयताएँ"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Accounts'?",
+      "options": [
+        "लेखा",
+        "तुलनपत्र",
+        "लेखापरीक्षा",
+        "लेखापरीक्षक"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Balance Sheet'?",
+      "options": [
+        "परिसंपत्तियाँ",
+        "देयताएँ",
+        "लेखा",
+        "तुलनपत्र"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Assets'?",
+      "options": [
+        "देयताएँ",
+        "परिसंपत्तियाँ",
+        "बकाया",
+        "उपदान"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Liabilities'?",
+      "options": [
+        "परिसंपत्तियाँ",
+        "अग्रिम",
+        "देयताएँ",
+        "व्यय"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Arrears'?",
+      "options": [
+        "बकाया",
+        "अग्रिम",
+        "प्रतिपूर्ति",
+        "मानदेय"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Advance'?",
+      "options": [
+        "बकाया",
+        "पारिश्रमिक",
+        "उपदान",
+        "अग्रिम"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Reimbursement'?",
+      "options": [
+        "क्षतिपूर्ति / मुआवजा",
+        "प्रतिपूर्ति",
+        "पारिश्रमिक",
+        "अग्रिम"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Compensation'?",
+      "options": [
+        "प्रतिपूर्ति",
+        "मानदेय",
+        "क्षतिपूर्ति / मुआवजा",
+        "उपदान"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Remuneration'?",
+      "options": [
+        "पारिश्रमिक",
+        "मानदेय",
+        "उपदान",
+        "महँगाई भत्ता"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Honorarium'?",
+      "options": [
+        "पारिश्रमिक",
+        "उपदान",
+        "बकाया",
+        "मानदेय"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Dearness Allowance'?",
+      "options": [
+        "भविष्य निधि",
+        "महँगाई भत्ता",
+        "अर्जित अवकाश",
+        "पारिश्रमिक"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Gratuity'?",
+      "options": [
+        "मानदेय",
+        "प्रतिपूर्ति",
+        "उपदान",
+        "अग्रिम"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Provident Fund'?",
+      "options": [
+        "भविष्य निधि",
+        "आकस्मिकता निधि",
+        "संचित निधि",
+        "तुलनपत्र"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Contingency Fund'?",
+      "options": [
+        "संचित निधि",
+        "भविष्य निधि",
+        "आकस्मिक अवकाश",
+        "आकस्मिकता निधि"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Consolidated Fund'?",
+      "options": [
+        "आकस्मिकता निधि",
+        "संचित निधि",
+        "भविष्य निधि",
+        "विनियोग"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Constitution'?",
+      "options": [
+        "विधान",
+        "अधिनियम",
+        "संविधान",
+        "विधेयक"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Legislation'?",
+      "options": [
+        "विधान",
+        "विधानमंडल",
+        "अधिनियम",
+        "उपविधियाँ"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Legislature'?",
+      "options": [
+        "कार्यपालिका",
+        "न्यायपालिका",
+        "विधान",
+        "विधानमंडल"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Executive'?",
+      "options": [
+        "न्यायपालिका",
+        "कार्यपालिका",
+        "विधानमंडल",
+        "संविधान"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Judiciary'?",
+      "options": [
+        "कार्यपालिका",
+        "विधानमंडल",
+        "न्यायपालिका",
+        "मध्यस्थता"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Act'?",
+      "options": [
+        "अधिनियम",
+        "विधेयक",
+        "उपविधियाँ",
+        "विधान"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Bill'?",
+      "options": [
+        "अधिनियम",
+        "शपथपत्र",
+        "उपविधियाँ",
+        "विधेयक"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Bye-laws'?",
+      "options": [
+        "अधिनियम",
+        "उपविधियाँ",
+        "विधेयक",
+        "निर्णय"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Affidavit'?",
+      "options": [
+        "अपील",
+        "निर्णय",
+        "शपथपत्र",
+        "याचिका"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Arbitration'?",
+      "options": [
+        "मध्यस्थता",
+        "न्यायनिर्णयन",
+        "मुकदमेबाजी",
+        "अभियोजन"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Adjudication'?",
+      "options": [
+        "मध्यस्थता",
+        "मुकदमेबाजी",
+        "दोषसिद्धि",
+        "न्यायनिर्णयन"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Litigation'?",
+      "options": [
+        "अभियोजन",
+        "मुकदमेबाजी",
+        "मध्यस्थता",
+        "दोषमुक्ति"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Plaintiff'?",
+      "options": [
+        "प्रतिवादी",
+        "अपीलकर्ता",
+        "वादी",
+        "अभियुक्त"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Defendant'?",
+      "options": [
+        "प्रतिवादी",
+        "वादी",
+        "अपीलकर्ता",
+        "अभियुक्त"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Appellant'?",
+      "options": [
+        "वादी",
+        "प्रतिवादी",
+        "अभियुक्त",
+        "अपीलकर्ता"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Accused'?",
+      "options": [
+        "अभियोजन",
+        "अभियुक्त",
+        "प्रतिवादी",
+        "अपीलकर्ता"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Prosecution'?",
+      "options": [
+        "अभियुक्त",
+        "दोषसिद्धि",
+        "अभियोजन",
+        "दोषमुक्ति"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Conviction'?",
+      "options": [
+        "दोषसिद्धि",
+        "दोषमुक्ति",
+        "अभियोजन",
+        "निर्णय"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Acquittal'?",
+      "options": [
+        "दोषसिद्धि",
+        "संज्ञान",
+        "निर्णय",
+        "दोषमुक्ति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Verdict'?",
+      "options": [
+        "संज्ञान",
+        "निर्णय",
+        "अपील",
+        "साक्ष्य / गवाही"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Indemnity'?",
+      "options": [
+        "उपशमन",
+        "प्रतिपूर्ति",
+        "क्षतिपूर्ति",
+        "निरसन"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Testimony'?",
+      "options": [
+        "साक्ष्य / गवाही",
+        "संज्ञान",
+        "शपथपत्र",
+        "अपील"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Cognizance'?",
+      "options": [
+        "उन्मूलन",
+        "उपशमन",
+        "निरसन",
+        "संज्ञान"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Appeal'?",
+      "options": [
+        "निर्णय",
+        "अपील",
+        "याचिका",
+        "संज्ञान"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Abatement'?",
+      "options": [
+        "उन्मूलन",
+        "निरसन",
+        "उपशमन",
+        "स्थगन"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Abolition'?",
+      "options": [
+        "उन्मूलन",
+        "उपशमन",
+        "निरसन",
+        "गणपूर्ति"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Repeal'?",
+      "options": [
+        "उन्मूलन",
+        "उपशमन",
+        "स्थगन",
+        "निरसन"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Agenda'?",
+      "options": [
+        "कार्यवृत्त",
+        "कार्यसूची",
+        "कार्यवाही",
+        "गणपूर्ति"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Minutes'?",
+      "options": [
+        "कार्यसूची",
+        "कार्यवाही",
+        "कार्यवृत्त",
+        "विचार-विमर्श"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Proceedings'?",
+      "options": [
+        "कार्यवाही",
+        "कार्यसूची",
+        "कार्यवृत्त",
+        "स्थगन"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Quorum'?",
+      "options": [
+        "बहुमत",
+        "स्थगन",
+        "सर्वसम्मत",
+        "गणपूर्ति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Adjournment'?",
+      "options": [
+        "स्थगन प्रस्ताव",
+        "स्थगन",
+        "निंदा प्रस्ताव",
+        "कटौती प्रस्ताव"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Adjournment Motion'?",
+      "options": [
+        "स्थगन",
+        "अविश्वास प्रस्ताव",
+        "स्थगन प्रस्ताव",
+        "ध्यानाकर्षण प्रस्ताव"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'No-confidence Motion'?",
+      "options": [
+        "अविश्वास प्रस्ताव",
+        "विश्वास प्रस्ताव",
+        "निंदा प्रस्ताव",
+        "विशेषाधिकार प्रस्ताव"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Confidence Motion'?",
+      "options": [
+        "अविश्वास प्रस्ताव",
+        "कटौती प्रस्ताव",
+        "स्थगन प्रस्ताव",
+        "विश्वास प्रस्ताव"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Censure Motion'?",
+      "options": [
+        "विशेषाधिकार प्रस्ताव",
+        "निंदा प्रस्ताव",
+        "कटौती प्रस्ताव",
+        "ध्यानाकर्षण प्रस्ताव"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Calling Attention Motion'?",
+      "options": [
+        "विशेषाधिकार प्रस्ताव",
+        "निंदा प्रस्ताव",
+        "ध्यानाकर्षण प्रस्ताव",
+        "स्थगन प्रस्ताव"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Privilege Motion'?",
+      "options": [
+        "विशेषाधिकार प्रस्ताव",
+        "ध्यानाकर्षण प्रस्ताव",
+        "कटौती प्रस्ताव",
+        "अविश्वास प्रस्ताव"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Cut Motion'?",
+      "options": [
+        "स्थगन प्रस्ताव",
+        "निंदा प्रस्ताव",
+        "विश्वास प्रस्ताव",
+        "कटौती प्रस्ताव"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Question Hour'?",
+      "options": [
+        "शून्यकाल",
+        "प्रश्नकाल",
+        "विचार-विमर्श",
+        "कार्यवाही"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Zero Hour'?",
+      "options": [
+        "प्रश्नकाल",
+        "कार्यकाल",
+        "शून्यकाल",
+        "गणपूर्ति"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Deliberation'?",
+      "options": [
+        "विचार-विमर्श",
+        "आम सहमति",
+        "सर्वसम्मत",
+        "बहुमत"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Consensus'?",
+      "options": [
+        "बहुमत",
+        "सर्वसम्मत",
+        "विचार-विमर्श",
+        "आम सहमति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Unanimous'?",
+      "options": [
+        "आम सहमति",
+        "सर्वसम्मत",
+        "बहुमत",
+        "गणपूर्ति"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Majority'?",
+      "options": [
+        "गणपूर्ति",
+        "सर्वसम्मत",
+        "बहुमत",
+        "आम सहमति"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Referendum'?",
+      "options": [
+        "जनमत संग्रह",
+        "निर्वाचन क्षेत्र",
+        "बहुमत",
+        "आम सहमति"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Plebiscite'?",
+      "options": [
+        "गणपूर्ति",
+        "निर्वाचन क्षेत्र",
+        "सर्वसम्मत",
+        "जनमत-संग्रह"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Constituency'?",
+      "options": [
+        "समिति",
+        "निर्वाचन क्षेत्र",
+        "आयोग",
+        "जनमत संग्रह"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Committee'?",
+      "options": [
+        "आयोग",
+        "उपसमिति",
+        "समिति",
+        "संयोजक"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Commission'?",
+      "options": [
+        "आयोग",
+        "समिति",
+        "उपसमिति",
+        "संयोजक"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Sub-committee'?",
+      "options": [
+        "समिति",
+        "आयोग",
+        "संयोजक",
+        "उपसमिति"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Convener'?",
+      "options": [
+        "आयोग",
+        "संयोजक",
+        "उपसमिति",
+        "राजपत्रित अधिकारी"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Vice versa'?",
+      "options": [
+        "स्वतः ही",
+        "रूपरेखा",
+        "इसके विपरीत",
+        "घोषणा"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Ipso facto'?",
+      "options": [
+        "स्वतः ही",
+        "इसके विपरीत",
+        "सर्वसम्मत",
+        "संज्ञान"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Gazette'?",
+      "options": [
+        "राजपत्र अधिसूचना",
+        "राजपत्रित अधिकारी",
+        "घोषणापत्र",
+        "राजपत्र"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Gazette Notification'?",
+      "options": [
+        "राजपत्र",
+        "राजपत्र अधिसूचना",
+        "राजपत्रित अधिकारी",
+        "घोषणापत्र"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Gazetted Officer'?",
+      "options": [
+        "राजपत्र",
+        "राजपत्र अधिसूचना",
+        "राजपत्रित अधिकारी",
+        "संयोजक"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Manifesto'?",
+      "options": [
+        "घोषणापत्र",
+        "घोषणा",
+        "रूपरेखा",
+        "पहचान पत्र"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Blue Print'?",
+      "options": [
+        "घोषणापत्र",
+        "पहचान पत्र",
+        "घोषणा",
+        "रूपरेखा"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Identity Card'?",
+      "options": [
+        "घोषणापत्र",
+        "पहचान पत्र",
+        "सूचीपत्र",
+        "रूपरेखा"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Declaration'?",
+      "options": [
+        "घोषणापत्र",
+        "अस्वीकरण",
+        "घोषणा",
+        "रूपरेखा"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Disclaimer'?",
+      "options": [
+        "अस्वीकरण",
+        "घोषणा",
+        "उन्मूलन",
+        "निरसन"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Inventory'?",
+      "options": [
+        "सूचीपत्र",
+        "अभिलेख",
+        "संग्रहागार",
+        "मालसूची"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Catalogue'?",
+      "options": [
+        "मालसूची",
+        "सूचीपत्र",
+        "अभिलेख",
+        "अभिलेखागार"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Record'?",
+      "options": [
+        "अभिलेखागार",
+        "संग्रहागार",
+        "अभिलेख",
+        "मालसूची"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Archives'?",
+      "options": [
+        "अभिलेखागार",
+        "संग्रहागार",
+        "अभिलेख",
+        "मालसूची"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Repository'?",
+      "options": [
+        "अभिलेखागार",
+        "अभिलेख",
+        "सूचीपत्र",
+        "संग्रहागार"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Habeas Corpus'?",
+      "options": [
+        "परमादेश",
+        "बंदी प्रत्यक्षीकरण",
+        "उत्प्रेषण",
+        "अधिकार पृच्छा"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'Mandamus'?",
+      "options": [
+        "बंदी प्रत्यक्षीकरण",
+        "प्रतिषेध",
+        "परमादेश",
+        "अधिकार पृच्छा"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'Prohibition' (Constitutional Writ)?",
+      "options": [
+        "प्रतिषेध",
+        "परमादेश",
+        "उत्प्रेषण",
+        "अधिकार पृच्छा"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'Certiorari'?",
+      "options": [
+        "प्रतिषेध",
+        "परमादेश",
+        "बंदी प्रत्यक्षीकरण",
+        "उत्प्रेषण"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'Quo Warranto'?",
+      "options": [
+        "उत्प्रेषण",
+        "अधिकार पृच्छा",
+        "परमादेश",
+        "प्रतिषेध"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Circular - परिपत्र",
+        "Reminder - अनुस्मारक",
+        "Endorsement - पावती",
+        "Memorandum - ज्ञापन"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Press Note - प्रेस टिप्पणी",
+        "Tender Notice - विज्ञापन",
+        "Press Release - प्रेस विज्ञप्ति",
+        "Notification - अधिसूचना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Ordinance - अध्यादेश",
+        "Amendment - संशोधन",
+        "Petition - याचिका",
+        "Revision - निवारण"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Discrepancy - अनियमितता",
+        "Exemption - छूट",
+        "Relaxation - शिथिलीकरण",
+        "Protocol - प्रोटोकॉल / शिष्टाचार"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Recruitment - भर्ती",
+        "Deputation - प्रतिनियुक्ति",
+        "Probation - कार्यकाल",
+        "Promotion - पदोन्नति"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Appropriation - विनियोग",
+        "Arrears - अग्रिम",
+        "Allocation - आवंटन",
+        "Expenditure - व्यय"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Remuneration - पारिश्रमिक",
+        "Dearness Allowance - महँगाई भत्ता",
+        "Reimbursement - प्रतिपूर्ति",
+        "Honorarium - उपदान"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Contingency Fund - संचित निधि",
+        "Provident Fund - भविष्य निधि",
+        "Revenue - राजस्व",
+        "Balance Sheet - तुलनपत्र"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Legislation - विधान",
+        "Legislature - विधानमंडल",
+        "Judiciary - कार्यपालिका",
+        "Bye-laws - उपविधियाँ"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Affidavit - शपथपत्र",
+        "Adjudication - मुकदमेबाजी",
+        "Arbitration - मध्यस्थता",
+        "Testimony - साक्ष्य / गवाही"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Plaintiff - वादी",
+        "Appellant - अपीलकर्ता",
+        "Conviction - दोषसिद्धि",
+        "Prosecution - अभियुक्त"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Minutes - कार्यसूची",
+        "Quorum - गणपूर्ति",
+        "Censure Motion - निंदा प्रस्ताव",
+        "Calling Attention Motion - ध्यानाकर्षण प्रस्ताव"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Habeas Corpus - बंदी प्रत्यक्षीकरण",
+        "Mandamus - परमादेश",
+        "Certiorari - अधिकार पृच्छा",
+        "Prohibition (Writ) - प्रतिषेध"
+      ],
+      "answer": 2
+    }
   ]
 }
