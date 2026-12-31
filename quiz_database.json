@@ -400,5 +400,1127 @@
       ],
       "answer": 1
     }
+  ],
+  "VIPM_Vocab_PYQ": [
+    {
+      "question": "What is the one-word substitution for: 'One who collects or studies coins.'?",
+      "options": [
+        "Philatelist",
+        "Curator",
+        "Numismatist",
+        "Arbitrator"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who collects or studies postage stamps.'?",
+      "options": [
+        "Numismatist",
+        "Philatelist",
+        "Bibliophile",
+        "Archives"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who is skilled at public speaking.'?",
+      "options": [
+        "Polyglot",
+        "Ambassador",
+        "Somniloquist",
+        "Orator"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who promotes the welfare of humanity, especially through donations.'?",
+      "options": [
+        "Philanthropist",
+        "Mercenary",
+        "Misanthrope",
+        "Egotist"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who speaks several languages.'?",
+      "options": [
+        "Orator",
+        "Extempore",
+        "Polyglot",
+        "Connoisseur"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who takes a superficial interest in a subject without serious commitment.'?",
+      "options": [
+        "Connoisseur",
+        "Dilettante",
+        "Philistine",
+        "Ascetic"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'A soldier who fights for money rather than loyalty to a country.'?",
+      "options": [
+        "Ambassador",
+        "Arbitrator",
+        "Sinecure",
+        "Mercenary"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'A paid position requiring little or no work.'?",
+      "options": [
+        "Sinecure",
+        "Extempore",
+        "Archives",
+        "Curator"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who hates mankind.'?",
+      "options": [
+        "Misogynist",
+        "Misogamist",
+        "Misanthrope",
+        "Philanthropist"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who hates women.'?",
+      "options": [
+        "Misanthrope",
+        "Misogynist",
+        "Misogamist",
+        "Narcissist"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who hates marriage.'?",
+      "options": [
+        "Misogynist",
+        "Ascetic",
+        "Misanthrope",
+        "Misogamist"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who loves books.'?",
+      "options": [
+        "Bibliophile",
+        "Philatelist",
+        "Numismatist",
+        "Philistine"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who walks in sleep.'?",
+      "options": [
+        "Somniloquist",
+        "Extempore",
+        "Somnambulist",
+        "Ascetic"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who talks in sleep.'?",
+      "options": [
+        "Somnambulist",
+        "Somniloquist",
+        "Orator",
+        "Egotist"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who knows everything.'?",
+      "options": [
+        "Omniscient",
+        "Omnipotent",
+        "Connoisseur",
+        "Polyglot"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who has unlimited power.'?",
+      "options": [
+        "Omniscient",
+        "Ambassador",
+        "Arbitrator",
+        "Omnipotent"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who talks excessively about oneself.'?",
+      "options": [
+        "Narcissist",
+        "Egotist",
+        "Altruist",
+        "Orator"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who is selflessly concerned about the welfare of others.'?",
+      "options": [
+        "Egotist",
+        "Mercenary",
+        "Altruist",
+        "Misanthrope"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who renounces worldly pleasures and practises self-discipline.'?",
+      "options": [
+        "Ascetic",
+        "Dilettante",
+        "Agnostic",
+        "Credulous"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who has expert knowledge of art or matters of taste.'?",
+      "options": [
+        "Philistine",
+        "Dilettante",
+        "Curator",
+        "Connoisseur"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'An official representative of a country in another country.'?",
+      "options": [
+        "Arbitrator",
+        "Ambassador",
+        "Mercenary",
+        "Curator"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One appointed to settle a dispute between two parties.'?",
+      "options": [
+        "Ambassador",
+        "Orator",
+        "Arbitrator",
+        "Theist"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'Too ready to believe what others say.'?",
+      "options": [
+        "Credulous",
+        "Agnostic",
+        "Egotist",
+        "Extempore"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'Spoken or performed without prior preparation.'?",
+      "options": [
+        "Sinecure",
+        "Somniloquist",
+        "Archives",
+        "Extempore"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who is in charge of a museum or an art collection.'?",
+      "options": [
+        "Connoisseur",
+        "Curator",
+        "Bibliophile",
+        "Numismatist"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who has excessive admiration for oneself.'?",
+      "options": [
+        "Egotist",
+        "Altruist",
+        "Narcissist",
+        "Ascetic"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who is indifferent or hostile to art and culture.'?",
+      "options": [
+        "Philistine",
+        "Connoisseur",
+        "Dilettante",
+        "Philatelist"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the one-word substitution for: 'A collection of historical documents or the place where they are preserved.'?",
+      "options": [
+        "Sinecure",
+        "Curator",
+        "Extempore",
+        "Archives"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who believes in the existence of God or gods.'?",
+      "options": [
+        "Agnostic",
+        "Theist",
+        "Ascetic",
+        "Credulous"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the one-word substitution for: 'One who believes that the existence of God is unknown or unknowable.'?",
+      "options": [
+        "Theist",
+        "Misanthrope",
+        "Agnostic",
+        "Omniscient"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Numismatist'?",
+      "options": [
+        "One who collects or studies postage stamps.",
+        "One who collects or studies coins.",
+        "One who loves books.",
+        "One who is in charge of a museum or an art collection."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Philatelist'?",
+      "options": [
+        "One who collects or studies coins.",
+        "One who loves books.",
+        "One who is indifferent or hostile to art and culture.",
+        "One who collects or studies postage stamps."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Orator'?",
+      "options": [
+        "One who is skilled at public speaking.",
+        "One who speaks several languages.",
+        "One who talks in sleep.",
+        "One who talks excessively about oneself."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Philanthropist'?",
+      "options": [
+        "One who hates mankind.",
+        "One who renounces worldly pleasures and practises self-discipline.",
+        "One who promotes the welfare of humanity, especially through donations.",
+        "One who collects or studies postage stamps."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Polyglot'?",
+      "options": [
+        "One who is skilled at public speaking.",
+        "One who speaks several languages.",
+        "Spoken or performed without prior preparation.",
+        "One who talks in sleep."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Dilettante'?",
+      "options": [
+        "One who has expert knowledge of art or matters of taste.",
+        "One who is indifferent or hostile to art and culture.",
+        "One who is in charge of a museum or an art collection.",
+        "One who takes a superficial interest in a subject without serious commitment."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Mercenary'?",
+      "options": [
+        "A soldier who fights for money rather than loyalty to a country.",
+        "A paid position requiring little or no work.",
+        "An official representative of a country in another country.",
+        "One appointed to settle a dispute between two parties."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Sinecure'?",
+      "options": [
+        "A collection of historical documents or the place where they are preserved.",
+        "Spoken or performed without prior preparation.",
+        "A paid position requiring little or no work.",
+        "A soldier who fights for money rather than loyalty to a country."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Misanthrope'?",
+      "options": [
+        "One who hates women.",
+        "One who hates mankind.",
+        "One who hates marriage.",
+        "One who promotes the welfare of humanity, especially through donations."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Misogynist'?",
+      "options": [
+        "One who hates women.",
+        "One who hates mankind.",
+        "One who hates marriage.",
+        "One who has excessive admiration for oneself."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Misogamist'?",
+      "options": [
+        "One who hates mankind.",
+        "One who hates women.",
+        "One who hates marriage.",
+        "One who renounces worldly pleasures and practises self-discipline."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Bibliophile'?",
+      "options": [
+        "One who collects or studies coins.",
+        "One who collects or studies postage stamps.",
+        "One who is indifferent or hostile to art and culture.",
+        "One who loves books."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Somnambulist'?",
+      "options": [
+        "One who walks in sleep.",
+        "One who talks in sleep.",
+        "One who knows everything.",
+        "One who speaks several languages."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Somniloquist'?",
+      "options": [
+        "One who walks in sleep.",
+        "One who talks excessively about oneself.",
+        "One who is skilled at public speaking.",
+        "One who talks in sleep."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Omniscient'?",
+      "options": [
+        "One who has unlimited power.",
+        "One who knows everything.",
+        "One who believes in the existence of God or gods.",
+        "One who believes that the existence of God is unknown or unknowable."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Omnipotent'?",
+      "options": [
+        "One who knows everything.",
+        "One appointed to settle a dispute between two parties.",
+        "One who has unlimited power.",
+        "Too ready to believe what others say."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Egotist'?",
+      "options": [
+        "One who has excessive admiration for oneself.",
+        "One who is selflessly concerned about the welfare of others.",
+        "One who talks in sleep.",
+        "One who talks excessively about oneself."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Altruist'?",
+      "options": [
+        "One who is selflessly concerned about the welfare of others.",
+        "One who talks excessively about oneself.",
+        "One who hates mankind.",
+        "One who has excessive admiration for oneself."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Ascetic'?",
+      "options": [
+        "One who believes in the existence of God or gods.",
+        "One who renounces worldly pleasures and practises self-discipline.",
+        "One who takes a superficial interest in a subject without serious commitment.",
+        "One who hates marriage."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Connoisseur'?",
+      "options": [
+        "One who takes a superficial interest in a subject without serious commitment.",
+        "One who is indifferent or hostile to art and culture.",
+        "One who has expert knowledge of art or matters of taste.",
+        "One who is in charge of a museum or an art collection."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Ambassador'?",
+      "options": [
+        "One appointed to settle a dispute between two parties.",
+        "A soldier who fights for money rather than loyalty to a country.",
+        "One who is in charge of a museum or an art collection.",
+        "An official representative of a country in another country."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Arbitrator'?",
+      "options": [
+        "One appointed to settle a dispute between two parties.",
+        "An official representative of a country in another country.",
+        "One who is skilled at public speaking.",
+        "One who believes that the existence of God is unknown or unknowable."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Credulous'?",
+      "options": [
+        "One who believes in the existence of God or gods.",
+        "Too ready to believe what others say.",
+        "Spoken or performed without prior preparation.",
+        "One who believes that the existence of God is unknown or unknowable."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Extempore'?",
+      "options": [
+        "One who is skilled at public speaking.",
+        "A paid position requiring little or no work.",
+        "Spoken or performed without prior preparation.",
+        "A collection of historical documents or the place where they are preserved."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Curator'?",
+      "options": [
+        "One who collects or studies coins.",
+        "One who has expert knowledge of art or matters of taste.",
+        "A collection of historical documents or the place where they are preserved.",
+        "One who is in charge of a museum or an art collection."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Narcissist'?",
+      "options": [
+        "One who has excessive admiration for oneself.",
+        "One who talks excessively about oneself.",
+        "One who is selflessly concerned about the welfare of others.",
+        "Too ready to believe what others say."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the correct meaning of 'Philistine'?",
+      "options": [
+        "One who collects or studies postage stamps.",
+        "One who is indifferent or hostile to art and culture.",
+        "One who has expert knowledge of art or matters of taste.",
+        "One who loves books."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the correct meaning of 'Archives'?",
+      "options": [
+        "One who is in charge of a museum or an art collection.",
+        "A paid position requiring little or no work.",
+        "A collection of historical documents or the place where they are preserved.",
+        "One who collects or studies coins."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct meaning of 'Theist'?",
+      "options": [
+        "One who believes that the existence of God is unknown or unknowable.",
+        "One who renounces worldly pleasures and practises self-discipline.",
+        "Too ready to believe what others say.",
+        "One who believes in the existence of God or gods."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the correct meaning of 'Agnostic'?",
+      "options": [
+        "One who believes that the existence of God is unknown or unknowable.",
+        "One who believes in the existence of God or gods.",
+        "One who knows everything.",
+        "Too ready to believe what others say."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the meaning of the idiom 'A blessing in disguise'?",
+      "options": [
+        "A cause of disagreement or dispute.",
+        "Something that is very easy to accomplish.",
+        "Something that seems bad initially but proves beneficial.",
+        "A particularly memorable or important day."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the meaning of the idiom 'At sixes and sevens'?",
+      "options": [
+        "In a state of confusion or disorder.",
+        "Very rarely.",
+        "Great excitement or anger over a trivial matter.",
+        "To manage one's expenses within one's income."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the meaning of the idiom 'Beat around the bush'?",
+      "options": [
+        "To initiate a conversation and remove awkwardness.",
+        "To say or identify exactly the right thing.",
+        "To reveal a secret.",
+        "To avoid discussing the main issue."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the meaning of the idiom 'Break the ice'?",
+      "options": [
+        "To make an already bad situation worse.",
+        "To initiate a conversation and remove awkwardness.",
+        "To deliberately ignore something.",
+        "To regret something that cannot be changed."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the meaning of the idiom 'A bone of contention'?",
+      "options": [
+        "A person uncomfortable in unfamiliar surroundings.",
+        "Something that seems bad initially but proves beneficial.",
+        "A cause of disagreement or dispute.",
+        "A particularly memorable or important day."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the meaning of the idiom 'Burn the midnight oil'?",
+      "options": [
+        "To work or study late at night.",
+        "To make every possible effort.",
+        "To make an already bad situation worse.",
+        "To manage one's expenses within one's income."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the meaning of the idiom 'Cry over spilt milk'?",
+      "options": [
+        "To suspect something dishonest or wrong.",
+        "To reveal a secret.",
+        "To accept something with doubt or suspicion.",
+        "To regret something that cannot be changed."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the meaning of the idiom 'A fish out of water'?",
+      "options": [
+        "Something that is very easy to accomplish.",
+        "A person uncomfortable in unfamiliar surroundings.",
+        "In a state of confusion or disorder.",
+        "A cause of disagreement or dispute."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the meaning of the idiom 'Hit the nail on the head'?",
+      "options": [
+        "To avoid discussing the main issue.",
+        "To make every possible effort.",
+        "To say or identify exactly the right thing.",
+        "To initiate a conversation and remove awkwardness."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the meaning of the idiom 'Once in a blue moon'?",
+      "options": [
+        "Very rarely.",
+        "A particularly memorable or important day.",
+        "In a state of confusion or disorder.",
+        "Something that is very easy to accomplish."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the meaning of the idiom 'A red-letter day'?",
+      "options": [
+        "Something that seems bad initially but proves beneficial.",
+        "Great excitement or anger over a trivial matter.",
+        "Very rarely.",
+        "A particularly memorable or important day."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the meaning of the idiom 'Spill the beans'?",
+      "options": [
+        "To deliberately ignore something.",
+        "To reveal a secret.",
+        "To regret something that cannot be changed.",
+        "To suspect something dishonest or wrong."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the meaning of the idiom 'Take with a pinch of salt'?",
+      "options": [
+        "To suspect something dishonest or wrong.",
+        "To deliberately ignore something.",
+        "To accept something with doubt or suspicion.",
+        "To say or identify exactly the right thing."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the meaning of the idiom 'Turn a deaf ear'?",
+      "options": [
+        "To deliberately ignore something.",
+        "To avoid discussing the main issue.",
+        "To initiate a conversation and remove awkwardness.",
+        "To reveal a secret."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the meaning of the idiom 'Smell a rat'?",
+      "options": [
+        "To accept something with doubt or suspicion.",
+        "To regret something that cannot be changed.",
+        "To work or study late at night.",
+        "To suspect something dishonest or wrong."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the meaning of the idiom 'Leave no stone unturned'?",
+      "options": [
+        "To manage one's expenses within one's income.",
+        "To make every possible effort.",
+        "To work or study late at night.",
+        "To avoid discussing the main issue."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the meaning of the idiom 'Make both ends meet'?",
+      "options": [
+        "To make every possible effort.",
+        "To initiate a conversation and remove awkwardness.",
+        "To manage one's expenses within one's income.",
+        "In a state of confusion or disorder."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the meaning of the idiom 'A storm in a teacup'?",
+      "options": [
+        "Great excitement or anger over a trivial matter.",
+        "To make an already bad situation worse.",
+        "A cause of disagreement or dispute.",
+        "A person uncomfortable in unfamiliar surroundings."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the meaning of the idiom 'Add fuel to the fire'?",
+      "options": [
+        "Great excitement or anger over a trivial matter.",
+        "To work or study late at night.",
+        "To regret something that cannot be changed.",
+        "To make an already bad situation worse."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the meaning of the idiom 'A cakewalk'?",
+      "options": [
+        "Something that seems bad initially but proves beneficial.",
+        "Something that is very easy to accomplish.",
+        "Very rarely.",
+        "A particularly memorable or important day."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which idiom means: 'Something that seems bad initially but proves beneficial.'?",
+      "options": [
+        "A red-letter day",
+        "A cakewalk",
+        "A bone of contention",
+        "A blessing in disguise"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which idiom means: 'In a state of confusion or disorder.'?",
+      "options": [
+        "A storm in a teacup",
+        "At sixes and sevens",
+        "Once in a blue moon",
+        "A fish out of water"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which idiom means: 'To avoid discussing the main issue.'?",
+      "options": [
+        "Beat around the bush",
+        "Hit the nail on the head",
+        "Turn a deaf ear",
+        "Break the ice"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which idiom means: 'To initiate a conversation and remove awkwardness.'?",
+      "options": [
+        "Spill the beans",
+        "Leave no stone unturned",
+        "Break the ice",
+        "Beat around the bush"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which idiom means: 'A cause of disagreement or dispute.'?",
+      "options": [
+        "A storm in a teacup",
+        "A blessing in disguise",
+        "A cakewalk",
+        "A bone of contention"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which idiom means: 'To work or study late at night.'?",
+      "options": [
+        "Leave no stone unturned",
+        "Burn the midnight oil",
+        "Make both ends meet",
+        "Add fuel to the fire"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which idiom means: 'To regret something that cannot be changed.'?",
+      "options": [
+        "Cry over spilt milk",
+        "Take with a pinch of salt",
+        "Smell a rat",
+        "Turn a deaf ear"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which idiom means: 'A person uncomfortable in unfamiliar surroundings.'?",
+      "options": [
+        "At sixes and sevens",
+        "Once in a blue moon",
+        "A fish out of water",
+        "A red-letter day"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which idiom means: 'To say or identify exactly the right thing.'?",
+      "options": [
+        "Beat around the bush",
+        "Break the ice",
+        "Spill the beans",
+        "Hit the nail on the head"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which idiom means: 'Very rarely.'?",
+      "options": [
+        "A red-letter day",
+        "Once in a blue moon",
+        "A cakewalk",
+        "At sixes and sevens"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which idiom means: 'A particularly memorable or important day.'?",
+      "options": [
+        "A red-letter day",
+        "Once in a blue moon",
+        "A blessing in disguise",
+        "A cakewalk"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which idiom means: 'To reveal a secret.'?",
+      "options": [
+        "Smell a rat",
+        "Turn a deaf ear",
+        "Spill the beans",
+        "Cry over spilt milk"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which idiom means: 'To accept something with doubt or suspicion.'?",
+      "options": [
+        "Smell a rat",
+        "Turn a deaf ear",
+        "Hit the nail on the head",
+        "Take with a pinch of salt"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which idiom means: 'To deliberately ignore something.'?",
+      "options": [
+        "Beat around the bush",
+        "Turn a deaf ear",
+        "Take with a pinch of salt",
+        "Spill the beans"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which idiom means: 'To suspect something dishonest or wrong.'?",
+      "options": [
+        "Smell a rat",
+        "Take with a pinch of salt",
+        "Cry over spilt milk",
+        "Break the ice"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which idiom means: 'To make every possible effort.'?",
+      "options": [
+        "Burn the midnight oil",
+        "Make both ends meet",
+        "Leave no stone unturned",
+        "Add fuel to the fire"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which idiom means: 'To manage one's expenses within one's income.'?",
+      "options": [
+        "Leave no stone unturned",
+        "Burn the midnight oil",
+        "At sixes and sevens",
+        "Make both ends meet"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which idiom means: 'Great excitement or anger over a trivial matter.'?",
+      "options": [
+        "Add fuel to the fire",
+        "A storm in a teacup",
+        "A bone of contention",
+        "At sixes and sevens"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which idiom means: 'To make an already bad situation worse.'?",
+      "options": [
+        "Add fuel to the fire",
+        "A storm in a teacup",
+        "Burn the midnight oil",
+        "Cry over spilt milk"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which idiom means: 'Something that is very easy to accomplish.'?",
+      "options": [
+        "A blessing in disguise",
+        "A red-letter day",
+        "A cakewalk",
+        "Once in a blue moon"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Numismatist - Collects or studies coins",
+        "Philatelist - Collects or studies postage stamps",
+        "Orator - Speaks several languages",
+        "Bibliophile - Loves books"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Misanthrope - Hates mankind",
+        "Misogynist - Hates marriage",
+        "Philanthropist - Promotes humanity's welfare via donations",
+        "Altruist - Selflessly concerned for others' welfare"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Somnambulist - Walks in sleep",
+        "Somniloquist - Talks in sleep",
+        "Arbitrator - Settles a dispute between two parties",
+        "Omnipotent - Knows everything"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Dilettante - Expert in art and matters of taste",
+        "Philistine - Indifferent or hostile to art and culture",
+        "Curator - In charge of a museum or art collection",
+        "Archives - Historical documents or place preserving them"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Sinecure - Paid position with little or no work",
+        "Mercenary - Soldier who fights for money",
+        "Extempore - Prepared well in advance",
+        "Credulous - Too ready to believe others"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Egotist - Talks excessively about oneself",
+        "Ascetic - Seeks excessive worldly pleasures",
+        "Narcissist - Excessive admiration for oneself",
+        "Connoisseur - Expert in art or matters of taste"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following One-Word Substitution pairs is NOT correctly matched?",
+      "options": [
+        "Ambassador - Official representative in another country",
+        "Polyglot - Speaks several languages",
+        "Theist - Believes in the existence of God",
+        "Agnostic - Denies God exists with complete certainty"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which of the following Idiom pairs is NOT correctly matched?",
+      "options": [
+        "A blessing in disguise - A cause of disagreement",
+        "At sixes and sevens - In confusion or disorder",
+        "Beat around the bush - Avoid the main issue",
+        "Break the ice - Initiate a conversation"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which of the following Idiom pairs is NOT correctly matched?",
+      "options": [
+        "Burn the midnight oil - Work or study late at night",
+        "Cry over spilt milk - Regret what cannot be changed",
+        "Spill the beans - Deliberately ignore something",
+        "Once in a blue moon - Very rarely"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following Idiom pairs is NOT correctly matched?",
+      "options": [
+        "A red-letter day - Memorable or important day",
+        "Smell a rat - Make every possible effort",
+        "A storm in a teacup - Excitement over a trivial matter",
+        "A cakewalk - Very easy to accomplish"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following Idiom pairs is NOT correctly matched?",
+      "options": [
+        "A fish out of water - Uncomfortable in unfamiliar places",
+        "Hit the nail on the head - Say exactly the right thing",
+        "Take with a pinch of salt - Accept with complete trust",
+        "Make both ends meet - Live within one's income"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following Idiom pairs is NOT correctly matched?",
+      "options": [
+        "Add fuel to the fire - Make a bad situation worse",
+        "Turn a deaf ear - Deliberately ignore something",
+        "Leave no stone unturned - Make every possible effort",
+        "A bone of contention - A very easy task"
+      ],
+      "answer": 3
+    }
   ]
 }
