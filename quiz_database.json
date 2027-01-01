@@ -4324,5 +4324,1147 @@
       ],
       "answer": 2
     }
+  ],
+  "VIPM_Irregular_Confusing_Verbs": [
+    {
+      "question": "What are the V2 (Past) and V3 (Past Participle) forms of 'Arise'?",
+      "options": [
+        "Arised - Arised",
+        "Arose - Arisen",
+        "Aroused - Aroused",
+        "Arisen - Arose"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Awake'?",
+      "options": [
+        "Awoke - Awoke",
+        "Awaked - Awoke",
+        "Awoke - Awaken (standard: Awoken)",
+        "Awaken - Awoke"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Bear' (सहना)?",
+      "options": [
+        "Bore - Borne",
+        "Bore - Born",
+        "Beared - Beared",
+        "Borne - Bore"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Begin'?",
+      "options": [
+        "Begun - Began",
+        "Begined - Begined",
+        "Began - Began",
+        "Began - Begun"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Bite'?",
+      "options": [
+        "Bited - Bited",
+        "Bit - Bitten",
+        "Bite - Bitten",
+        "Bitten - Bit"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Blow'?",
+      "options": [
+        "Blowed - Blowed",
+        "Blown - Blew",
+        "Blew - Blown",
+        "Blew - Blewed"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Bind'?",
+      "options": [
+        "Bound - Bound",
+        "Binded - Binded",
+        "Bounded - Bounded",
+        "Bound - Binded"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Bid' (आदेश देना / बोलना)?",
+      "options": [
+        "Bidded - Bidded",
+        "Bide - Bidden",
+        "Bidden - Bade",
+        "Bade - Bidden"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Break'?",
+      "options": [
+        "Breaked - Breaked",
+        "Broke - Broken",
+        "Broken - Broke",
+        "Broke - Broked"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Choose'?",
+      "options": [
+        "Choosed - Choosed",
+        "Chosen - Chose",
+        "Chose - Chosen",
+        "Chose - Chosed"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Cling'?",
+      "options": [
+        "Clung - Clung",
+        "Clinged - Clinged",
+        "Clang - Clung",
+        "Clung - Clinged"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Dig'?",
+      "options": [
+        "Digged - Digged",
+        "Dag - Dug",
+        "Dug - Digged",
+        "Dug - Dug"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Draw'?",
+      "options": [
+        "Drawed - Drawed",
+        "Drew - Drawn",
+        "Drawn - Drew",
+        "Drew - Drew"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Drink'?",
+      "options": [
+        "Drunk - Drank",
+        "Drinked - Drinked",
+        "Drank - Drunk",
+        "Drank - Dranked"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Drive'?",
+      "options": [
+        "Drove - Driven",
+        "Drived - Drived",
+        "Driven - Drove",
+        "Drove - Drove"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Forbid'?",
+      "options": [
+        "Forbided - Forbided",
+        "Forbidden - Forbade",
+        "Forbaded - Forbaded",
+        "Forbade - Forbidden"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Forget'?",
+      "options": [
+        "Forgetted - Forgetted",
+        "Forgot - Forgotten",
+        "Forgotten - Forgot",
+        "Forgot - Forgot"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Freeze'?",
+      "options": [
+        "Freezed - Freezed",
+        "Frozen - Froze",
+        "Froze - Frozen",
+        "Frozed - Frozen"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Give'?",
+      "options": [
+        "Gave - Given",
+        "Gived - Gived",
+        "Given - Gave",
+        "Gave - Gave"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Grind' (पीसना)?",
+      "options": [
+        "Grinded - Grinded",
+        "Grounded - Grounded",
+        "Ground - Grounded",
+        "Ground - Ground"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Grow'?",
+      "options": [
+        "Growed - Growed",
+        "Grew - Grown",
+        "Grown - Grew",
+        "Grew - Growed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Hide'?",
+      "options": [
+        "Hided - Hided",
+        "Hidden - Hid",
+        "Hid - Hidden",
+        "Hid - Hid"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Hold'?",
+      "options": [
+        "Held - Held",
+        "Holded - Holded",
+        "Held - Holded",
+        "Hold - Held"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Know'?",
+      "options": [
+        "Knowed - Knowed",
+        "Known - Knew",
+        "Knew - Knew",
+        "Knew - Known"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Ride'?",
+      "options": [
+        "Rided - Rided",
+        "Rode - Ridden",
+        "Ridden - Rode",
+        "Rode - Rode"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Ring'?",
+      "options": [
+        "Ringed - Ringed",
+        "Rung - Rang",
+        "Rang - Rung",
+        "Rang - Rang"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'See'?",
+      "options": [
+        "Saw - Seen",
+        "Seed - Seed",
+        "Sawed - Sawed",
+        "Seen - Saw"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Shake'?",
+      "options": [
+        "Shaked - Shaked",
+        "Shaken - Shook",
+        "Shook - Shook",
+        "Shook - Shaken"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Shine'?",
+      "options": [
+        "Shone - Shined",
+        "Shone - Shone",
+        "Shane - Shone",
+        "Shine - Shone"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Shoot'?",
+      "options": [
+        "Shooted - Shooted",
+        "Shot - Shooted",
+        "Shot - Shot",
+        "Shote - Shot"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Shrink'?",
+      "options": [
+        "Shrank - Shrunk",
+        "Shrinked - Shrinked",
+        "Shrunk - Shrank",
+        "Shrank - Shrank"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Sing'?",
+      "options": [
+        "Singed - Singed",
+        "Sung - Sang",
+        "Sang - Sang",
+        "Sang - Sung"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Sink'?",
+      "options": [
+        "Sinked - Sinked",
+        "Sank - Sunk",
+        "Sunk - Sank",
+        "Sank - Sank"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Slay'?",
+      "options": [
+        "Slayed - Slayed",
+        "Slain - Slew",
+        "Slew - Slain",
+        "Slew - Slew"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Spit'?",
+      "options": [
+        "Spat - Spat",
+        "Spitted - Spitted",
+        "Spit - Spat",
+        "Spot - Spat"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Stand'?",
+      "options": [
+        "Standed - Standed",
+        "Stood - Standed",
+        "Stod - Stod",
+        "Stood - Stood"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Steal'?",
+      "options": [
+        "Stealed - Stealed",
+        "Stole - Stolen",
+        "Stolen - Stole",
+        "Stole - Stole"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Stick'?",
+      "options": [
+        "Sticked - Sticked",
+        "Struck - Struck",
+        "Stuck - Stuck",
+        "Stack - Stuck"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Strike'?",
+      "options": [
+        "Struck - Struck",
+        "Striked - Striked",
+        "Stuck - Stuck",
+        "Stroked - Stroked"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Swear'?",
+      "options": [
+        "Sweared - Sweared",
+        "Sworn - Swore",
+        "Swore - Swore",
+        "Swore - Sworn"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Swim'?",
+      "options": [
+        "Swimmed - Swimmed",
+        "Swam - Swum",
+        "Swum - Swam",
+        "Swam - Swam"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Swing'?",
+      "options": [
+        "Swinged - Swinged",
+        "Swang - Swung",
+        "Swung - Swung",
+        "Swung - Swang"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Tear'?",
+      "options": [
+        "Tore - Torn",
+        "Teared - Teared",
+        "Torn - Tore",
+        "Tore - Tore"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Wear'?",
+      "options": [
+        "Weared - Weared",
+        "Worn - Wore",
+        "Wore - Wore",
+        "Wore - Worn"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Weave'?",
+      "options": [
+        "Weaved - Weaved",
+        "Wove - Woven",
+        "Woven - Wove",
+        "Wove - Wove"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Wring'?",
+      "options": [
+        "Wringed - Wringed",
+        "Wrang - Wrung",
+        "Wrung - Wrung",
+        "Wrung - Wrang"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Bleed'?",
+      "options": [
+        "Bled - Bled",
+        "Bleeded - Bleeded",
+        "Blood - Blood",
+        "Bled - Bleeded"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Deal'?",
+      "options": [
+        "Dealed - Dealed",
+        "Dolt - Dolt",
+        "Dealt - Dealed",
+        "Dealt - Dealt"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Kneel'?",
+      "options": [
+        "Kneeled - Kneeled",
+        "Knelt - Knelt",
+        "Knet - Knet",
+        "Knelt - Kneeled"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are the V2 and V3 forms of 'Seek'?",
+      "options": [
+        "Seeked - Seeked",
+        "Seekt - Seekt",
+        "Sought - Sought",
+        "Saw - Sought"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'Fall' (नीचे गिरना)?",
+      "options": [
+        "Fell - Fallen",
+        "Felled - Felled",
+        "Felt - Felt",
+        "Fall - Fallen"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Fell' (काट गिराना)?",
+      "options": [
+        "Fell - Fallen",
+        "Felt - Felt",
+        "Felled - Fallen",
+        "Felled - Felled"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'Hang' (फाँसी पर लटकाना)?",
+      "options": [
+        "Hung - Hung",
+        "Hanged - Hanged",
+        "Hang - Hanged",
+        "Hung - Hanged"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'Hang' (टाँगना)?",
+      "options": [
+        "Hanged - Hanged",
+        "Hang - Hung",
+        "Hung - Hung",
+        "Hanged - Hung"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'Find' (पाया जाना)?",
+      "options": [
+        "Found - Found",
+        "Founded - Founded",
+        "Finded - Finded",
+        "Found - Founded"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Found' (स्थापित करना / नींव डालना)?",
+      "options": [
+        "Found - Found",
+        "Finded - Finded",
+        "Founded - Found",
+        "Founded - Founded"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'Grind' (पीसना)?",
+      "options": [
+        "Grounded - Grounded",
+        "Ground - Ground",
+        "Grinded - Grinded",
+        "Ground - Grounded"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'Ground' (धरती या आधार पर रखना)?",
+      "options": [
+        "Ground - Ground",
+        "Grinded - Grinded",
+        "Grounded - Grounded",
+        "Grounded - Ground"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'Bear' (पैदा करना)?",
+      "options": [
+        "Bore - Born",
+        "Bore - Borne",
+        "Born - Borne",
+        "Beared - Born"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Bear' (सहना)?",
+      "options": [
+        "Bore - Born",
+        "Beared - Borne",
+        "Born - Bore",
+        "Bore - Borne"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'Rend' (चीरना)?",
+      "options": [
+        "Rented - Rented",
+        "Rent - Rent",
+        "Rended - Rended",
+        "Rend - Rent"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'Rent' (किराये पर रहना)?",
+      "options": [
+        "Rent - Rent",
+        "Rended - Rended",
+        "Rented - Rented",
+        "Rented - Rent"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'Lie' (झूठ बोलना)?",
+      "options": [
+        "Lied - Lied",
+        "Lay - Lain",
+        "Laid - Laid",
+        "Lie - Lain"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Lie' (लेटना / पड़े रहना)?",
+      "options": [
+        "Lied - Lied",
+        "Laid - Laid",
+        "Lay - Laid",
+        "Lay - Lain"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'Lay' (लेटाना / बिछाना)?",
+      "options": [
+        "Lay - Lain",
+        "Laid - Laid",
+        "Lied - Lied",
+        "Layed - Layed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'Rise' (ऊपर उठना)?",
+      "options": [
+        "Raised - Raised",
+        "Razed - Razed",
+        "Rose - Risen",
+        "Rised - Rised"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'Raise' (ऊपर उठाना / बढ़ाना)?",
+      "options": [
+        "Raised - Raised",
+        "Rose - Risen",
+        "Razed - Razed",
+        "Raise - Risen"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Raze' (नष्ट करना)?",
+      "options": [
+        "Rose - Risen",
+        "Raised - Raised",
+        "Razed - Risen",
+        "Razed - Razed"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'Stick' (चुभाना)?",
+      "options": [
+        "Struck - Struck",
+        "Stuck - Stuck",
+        "Sticked - Sticked",
+        "Stuck - Struck"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'Strike' (प्रहार करना)?",
+      "options": [
+        "Stuck - Stuck",
+        "Striked - Striked",
+        "Struck - Struck",
+        "Struck - Stuck"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'Fly' (उड़ना)?",
+      "options": [
+        "Flew - Flown",
+        "Flowed - Flowed",
+        "Flied - Flied",
+        "Flew - Flowed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Flow' (बहना)?",
+      "options": [
+        "Flew - Flown",
+        "Flowed - Flown",
+        "Flow - Flowed",
+        "Flowed - Flowed"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'Wind' (घुमाना)?",
+      "options": [
+        "Wounded - Wounded",
+        "Wound - Wound",
+        "Winded - Winded",
+        "Wound - Wounded"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'Wound' (जख्मी करना)?",
+      "options": [
+        "Wound - Wound",
+        "Winded - Winded",
+        "Wounded - Wounded",
+        "Wounded - Wound"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'See' (देखना)?",
+      "options": [
+        "Saw - Seen",
+        "Sawed - Sawed",
+        "Seed - Seed",
+        "Saw - Sawed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'Saw' (आरी से काटना)?",
+      "options": [
+        "Saw - Seen",
+        "Saw - Sawed",
+        "Seen - Sawed",
+        "Sawed - Sawed"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'नीचे गिरना'?",
+      "options": [
+        "Fell / Felled / Felled",
+        "Fall / Fell / Fallen",
+        "Fly / Flew / Flown",
+        "Flow / Flowed / Flowed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'काट गिराना'?",
+      "options": [
+        "Fall / Fell / Fallen",
+        "Rend / Rent / Rent",
+        "Fell / Felled / Felled",
+        "Saw / Sawed / Sawed"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which verb form set means 'फाँसी पर लटकाना'?",
+      "options": [
+        "Hang / Hanged / Hanged",
+        "Hang / Hung / Hung",
+        "Stick / Stuck / Stuck",
+        "Strike / Struck / Struck"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which verb form set means 'टाँगना'?",
+      "options": [
+        "Hang / Hanged / Hanged",
+        "Rise / Rose / Risen",
+        "Raise / Raised / Raised",
+        "Hang / Hung / Hung"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'पाया जाना'?",
+      "options": [
+        "Found / Founded / Founded",
+        "Find / Found / Found",
+        "See / Saw / Seen",
+        "Ground / Grounded / Grounded"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'स्थापित करना / नींव डालना'?",
+      "options": [
+        "Find / Found / Found",
+        "Grind / Ground / Ground",
+        "Found / Founded / Founded",
+        "Ground / Grounded / Grounded"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which verb form set means 'पीसना'?",
+      "options": [
+        "Grind / Ground / Ground",
+        "Ground / Grounded / Grounded",
+        "Rend / Rent / Rent",
+        "Saw / Sawed / Sawed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which verb form set means 'धरती या आधार पर रखना'?",
+      "options": [
+        "Grind / Ground / Ground",
+        "Found / Founded / Founded",
+        "Find / Found / Found",
+        "Ground / Grounded / Grounded"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'पैदा करना'?",
+      "options": [
+        "Bear / Bore / Borne",
+        "Bear / Bore / Born",
+        "Lie / Lay / Lain",
+        "Lay / Laid / Laid"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'सहना'?",
+      "options": [
+        "Bear / Bore / Born",
+        "Wound / Wounded / Wounded",
+        "Bear / Bore / Borne",
+        "Strike / Struck / Struck"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which verb form set means 'चीरना'?",
+      "options": [
+        "Rend / Rent / Rent",
+        "Rent / Rented / Rented",
+        "Saw / Sawed / Sawed",
+        "Fell / Felled / Felled"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which verb form set means 'किराये पर रहना'?",
+      "options": [
+        "Rend / Rent / Rent",
+        "Ground / Grounded / Grounded",
+        "Found / Founded / Founded",
+        "Rent / Rented / Rented"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'झूठ बोलना'?",
+      "options": [
+        "Lie / Lay / Lain",
+        "Lie / Lied / Lied",
+        "Lay / Laid / Laid",
+        "Raze / Razed / Razed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'लेटना / पड़े रहना'?",
+      "options": [
+        "Lie / Lied / Lied",
+        "Lay / Laid / Laid",
+        "Lie / Lay / Lain",
+        "Fall / Fell / Fallen"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which verb form set means 'लेटाना / बिछाना'?",
+      "options": [
+        "Lay / Laid / Laid",
+        "Lie / Lay / Lain",
+        "Lie / Lied / Lied",
+        "Ground / Grounded / Grounded"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which verb form set means 'ऊपर उठना'?",
+      "options": [
+        "Raise / Raised / Raised",
+        "Raze / Razed / Razed",
+        "Fly / Flew / Flown",
+        "Rise / Rose / Risen"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'ऊपर उठाना / बढ़ाना'?",
+      "options": [
+        "Rise / Rose / Risen",
+        "Raise / Raised / Raised",
+        "Raze / Razed / Razed",
+        "Hang / Hung / Hung"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'नष्ट करना'?",
+      "options": [
+        "Rise / Rose / Risen",
+        "Raise / Raised / Raised",
+        "Raze / Razed / Razed",
+        "Fell / Felled / Felled"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which verb form set means 'चुभाना'?",
+      "options": [
+        "Stick / Stuck / Stuck",
+        "Strike / Struck / Struck",
+        "Wound / Wounded / Wounded",
+        "Rend / Rent / Rent"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which verb form set means 'प्रहार करना'?",
+      "options": [
+        "Stick / Stuck / Stuck",
+        "Fell / Felled / Felled",
+        "Raze / Razed / Razed",
+        "Strike / Struck / Struck"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'उड़ना'?",
+      "options": [
+        "Flow / Flowed / Flowed",
+        "Fly / Flew / Flown",
+        "Rise / Rose / Risen",
+        "Wind / Wound / Wound"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'बहना'?",
+      "options": [
+        "Fly / Flew / Flown",
+        "Fall / Fell / Fallen",
+        "Flow / Flowed / Flowed",
+        "Wind / Wound / Wound"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which verb form set means 'घुमाना'?",
+      "options": [
+        "Wind / Wound / Wound",
+        "Wound / Wounded / Wounded",
+        "Flow / Flowed / Flowed",
+        "Strike / Struck / Struck"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which verb form set means 'जख्मी करना'?",
+      "options": [
+        "Wind / Wound / Wound",
+        "Stick / Stuck / Stuck",
+        "Rend / Rent / Rent",
+        "Wound / Wounded / Wounded"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which verb form set means 'देखना'?",
+      "options": [
+        "Saw / Sawed / Sawed",
+        "See / Saw / Seen",
+        "Find / Found / Found",
+        "Found / Founded / Founded"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which verb form set means 'आरी से काटना'?",
+      "options": [
+        "See / Saw / Seen",
+        "Rend / Rent / Rent",
+        "Saw / Sawed / Sawed",
+        "Fell / Felled / Felled"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which irregular verb set is NOT correctly matched?",
+      "options": [
+        "Shrink - Shrank - Shrunk",
+        "Sink - Sank - Sunk",
+        "Slay - Slayed - Slayed",
+        "Swear - Swore - Sworn"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which irregular verb set is NOT correctly matched?",
+      "options": [
+        "Forbid - Forbade - Forbidden",
+        "Wring - Wrang - Wrung",
+        "Weave - Wove - Woven",
+        "Kneel - Knelt - Knelt"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which irregular verb set is NOT correctly matched?",
+      "options": [
+        "Seek - Sought - Sought",
+        "Deal - Dealt - Dealt",
+        "Bleed - Bled - Bled",
+        "Cling - Clang - Clung"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Fell (काट गिराना) - Fell - Fallen",
+        "Fall (नीचे गिरना) - Fell - Fallen",
+        "Fly (उड़ना) - Flew - Flown",
+        "Flow (बहना) - Flowed - Flowed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Hang (टाँगना) - Hung - Hung",
+        "Rise (ऊपर उठना) - Rose - Risen",
+        "Hang (फाँसी पर लटकाना) - Hung - Hung",
+        "Raise (ऊपर उठाना / बढ़ाना) - Raised - Raised"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Lie (झूठ बोलना) - Lied - Lied",
+        "Lie (लेटना) - Laid - Laid",
+        "Lay (लेटाना / बिछाना) - Laid - Laid",
+        "Raze (नष्ट करना) - Razed - Razed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Find (पाया जाना) - Found - Found",
+        "Found (स्थापित करना) - Founded - Founded",
+        "Grind (पीसना) - Ground - Ground",
+        "Ground (आधार पर रखना) - Ground - Ground"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Wind (घुमाना) - Wounded - Wounded",
+        "Wound (जख्मी करना) - Wounded - Wounded",
+        "See (देखना) - Saw - Seen",
+        "Saw (आरी से काटना) - Sawed - Sawed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Stick (चुभाना) - Stuck - Stuck",
+        "Strike (प्रहार करना) - Struck - Struck",
+        "Bear (सहना) - Bore - Born",
+        "Rend (चीरना) - Rent - Rent"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which irregular verb set is NOT correctly matched?",
+      "options": [
+        "Bid - Bade - Bidden",
+        "Swim - Swum - Swam",
+        "Tear - Tore - Torn",
+        "Wear - Wore - Worn"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which irregular verb set is NOT correctly matched?",
+      "options": [
+        "Spit - Spat - Spat",
+        "Swing - Swung - Swung",
+        "Steal - Stole - Stolen",
+        "Ring - Rung - Rang"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which confusing verb pair is NOT correctly matched?",
+      "options": [
+        "Rent (किराये पर रहना) - Rent - Rent",
+        "Bear (पैदा करना) - Bore - Born",
+        "Bear (सहना) - Bore - Borne",
+        "Find (पाया जाना) - Found - Found"
+      ],
+      "answer": 0
+    }
   ]
 }
