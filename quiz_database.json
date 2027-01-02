@@ -5466,5 +5466,1257 @@
       ],
       "answer": 0
     }
+  ],
+  "VIPM_Irregular_Verbs_125": [
+    {
+      "question": "V2 and V3 of 'arise' (उठना/उत्पन्न होना)?",
+      "options": [
+        "arised - arised",
+        "arose - arisen",
+        "arisen - arose",
+        "aroused - aroused"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'awake' (जगाना/जागना)?",
+      "options": [
+        "awaked - awoke",
+        "awoken - awoke",
+        "awoke - awoken",
+        "awoke - awoke"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'be' (होना)?",
+      "options": [
+        "was/were - been",
+        "been - was/were",
+        "being - been",
+        "beed - beed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'bear' (सहन करना/जन्म देना)?",
+      "options": [
+        "beared - beared",
+        "borne - bore",
+        "bare - born",
+        "bore - borne/born"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'beat' (पीटना)?",
+      "options": [
+        "beated - beated",
+        "beat - beaten",
+        "bet - bet",
+        "beaten - beat"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'become' (बनना)?",
+      "options": [
+        "becomed - becomed",
+        "became - became",
+        "became - become",
+        "become - became"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'begin' (शुरू करना)?",
+      "options": [
+        "began - begun",
+        "begun - began",
+        "began - began",
+        "begined - begined"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'bend' (मोड़ना)?",
+      "options": [
+        "bended - bended",
+        "band - bent",
+        "bent - bended",
+        "bent - bent"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'bet' (शर्त लगाना)?",
+      "options": [
+        "batted - batted",
+        "bet - bet",
+        "bet - batten",
+        "bot - bot"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'bind' (बांधना)?",
+      "options": [
+        "binded - binded",
+        "bounded - bounded",
+        "bound - bound",
+        "bound - binded"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'bite' (काटना)?",
+      "options": [
+        "bit - bitten",
+        "bited - bited",
+        "bitten - bit",
+        "bit - bit"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'bleed' (खून बहना)?",
+      "options": [
+        "bleeded - bleeded",
+        "blood - blood",
+        "bled - bleeded",
+        "bled - bled"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'blow' (फूंक मारना)?",
+      "options": [
+        "blowed - blowed",
+        "blew - blown",
+        "blown - blew",
+        "blew - blew"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'break' (तोड़ना)?",
+      "options": [
+        "breaked - breaked",
+        "broken - broke",
+        "broke - broken",
+        "broke - broke"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'breed' (पालना/प्रजनन करना)?",
+      "options": [
+        "bred - bred",
+        "breeded - breeded",
+        "broad - broad",
+        "bred - breeded"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'bring' (लाना)?",
+      "options": [
+        "bringed - bringed",
+        "bought - bought",
+        "brung - brung",
+        "brought - brought"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'broadcast' (प्रसारण करना)?",
+      "options": [
+        "broadcasted - broadcasted",
+        "broadcast - broadcast",
+        "broadcost - broadcost",
+        "broadcast - broadcasted"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'build' (निर्माण करना)?",
+      "options": [
+        "builded - builded",
+        "bilt - bilt",
+        "built - built",
+        "built - builded"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'burn' (जलना/जलाना)?",
+      "options": [
+        "burnt/burned - burnt/burned",
+        "burn - burn",
+        "born - borne",
+        "burnd - burnd"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'burst' (फटना)?",
+      "options": [
+        "bursted - bursted",
+        "barst - barst",
+        "burst - bursted",
+        "burst - burst"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'buy' (खरीदना)?",
+      "options": [
+        "buyed - buyed",
+        "bought - bought",
+        "brought - brought",
+        "bught - bught"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'catch' (पकड़ना)?",
+      "options": [
+        "catched - catched",
+        "taught - taught",
+        "caught - caught",
+        "cought - cought"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'choose' (चुनना)?",
+      "options": [
+        "chose - chosen",
+        "choosed - choosed",
+        "chosen - chose",
+        "chose - chose"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'cling' (चिपकना)?",
+      "options": [
+        "clinged - clinged",
+        "clang - clung",
+        "clung - clinged",
+        "clung - clung"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'come' (आना)?",
+      "options": [
+        "comed - comed",
+        "came - come",
+        "come - came",
+        "came - came"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'cost' (कीमत होना)?",
+      "options": [
+        "costed - costed",
+        "cast - cast",
+        "cost - cost",
+        "cost - costed"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'creep' (रेंगना)?",
+      "options": [
+        "crept - crept",
+        "creeped - creeped",
+        "cropt - cropt",
+        "crept - creeped"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'cut' (काटना)?",
+      "options": [
+        "cutted - cutted",
+        "cat - cat",
+        "cut - cutted",
+        "cut - cut"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'deal' (व्यवहार करना/सौदा करना)?",
+      "options": [
+        "dealed - dealed",
+        "dealt - dealt",
+        "delt - dealt",
+        "dealt - dealed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'dig' (खोदना)?",
+      "options": [
+        "digged - digged",
+        "dag - dug",
+        "dug - dug",
+        "dug - digged"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'do' (करना)?",
+      "options": [
+        "did - done",
+        "done - did",
+        "did - did",
+        "doed - doed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'draw' (खींचना/चित्र बनाना)?",
+      "options": [
+        "drawed - drawed",
+        "drawn - drew",
+        "drew - drew",
+        "drew - drawn"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'dream' (सपना देखना)?",
+      "options": [
+        "dream - dream",
+        "dreamt/dreamed - dreamt/dreamed",
+        "drempt - drempt",
+        "dreamn - dreamn"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'drink' (पीना)?",
+      "options": [
+        "drinked - drinked",
+        "drunk - drank",
+        "drank - drunk",
+        "drank - drank"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'drive' (चलाना)?",
+      "options": [
+        "drove - driven",
+        "drived - drived",
+        "driven - drove",
+        "drove - drove"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'eat' (खाना)?",
+      "options": [
+        "eated - eated",
+        "eaten - ate",
+        "ate - ate",
+        "ate - eaten"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'fall' (गिरना)?",
+      "options": [
+        "felled - felled",
+        "fell - fallen",
+        "fallen - fell",
+        "falled - falled"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'feed' (खिलाना)?",
+      "options": [
+        "feeded - feeded",
+        "fed - feeded",
+        "fed - fed",
+        "fad - fad"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'feel' (महसूस करना)?",
+      "options": [
+        "felt - felt",
+        "feeled - feeled",
+        "fell - fallen",
+        "felt - feeled"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'fight' (लड़ना)?",
+      "options": [
+        "fighted - fighted",
+        "faught - faught",
+        "fought - fighted",
+        "fought - fought"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'find' (पाना/खोजना)?",
+      "options": [
+        "finded - finded",
+        "found - found",
+        "founded - founded",
+        "found - founded"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'fit' (फिट करना)?",
+      "options": [
+        "fat - fat",
+        "fitten - fitten",
+        "fit/fitted - fit/fitted",
+        "fought - fought"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'flee' (भागना)?",
+      "options": [
+        "fled - fled",
+        "fleed - fleed",
+        "flew - flown",
+        "fled - flown"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'fly' (उड़ना)?",
+      "options": [
+        "flied - flied",
+        "flowed - flowed",
+        "fled - fled",
+        "flew - flown"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'forbid' (मनाही करना)?",
+      "options": [
+        "forbided - forbided",
+        "forbade - forbidden",
+        "forbidden - forbade",
+        "forbaded - forbaded"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'forget' (भूलना)?",
+      "options": [
+        "forgetted - forgetted",
+        "forgotten - forgot",
+        "forgot - forgotten",
+        "forgot - forgot"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'forgive' (माफ करना)?",
+      "options": [
+        "forgave - forgiven",
+        "forgived - forgived",
+        "forgiven - forgave",
+        "forgave - forgave"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'freeze' (जमना)?",
+      "options": [
+        "freezed - freezed",
+        "frozen - froze",
+        "froze - froze",
+        "froze - frozen"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'get' (पाना/प्राप्त करना)?",
+      "options": [
+        "getted - getted",
+        "got - got/gotten",
+        "gotten - got",
+        "gat - got"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'give' (देना)?",
+      "options": [
+        "gived - gived",
+        "given - gave",
+        "gave - given",
+        "gave - gave"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'go' (जाना)?",
+      "options": [
+        "went - gone",
+        "goed - goed",
+        "gone - went",
+        "went - went"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'grow' (उगना/बढ़ना)?",
+      "options": [
+        "growed - growed",
+        "grown - grew",
+        "grew - grew",
+        "grew - grown"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'hang' (टांगना)?",
+      "options": [
+        "hanged - hanged",
+        "hung - hung",
+        "hang - hung",
+        "hung - hanged"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'have' (पास होना)?",
+      "options": [
+        "haved - haved",
+        "has - had",
+        "had - had",
+        "had - haved"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'hear' (सुनना)?",
+      "options": [
+        "heard - heard",
+        "heared - heared",
+        "herd - herd",
+        "heard - heared"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'hide' (छिपाना)?",
+      "options": [
+        "hided - hided",
+        "hidden - hid",
+        "hid - hid",
+        "hid - hidden"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'hit' (मारना)?",
+      "options": [
+        "hitted - hitted",
+        "hit - hit",
+        "hat - hat",
+        "hit - hitted"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'hold' (पकड़ना)?",
+      "options": [
+        "holded - holded",
+        "hould - hould",
+        "held - held",
+        "held - holded"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'hurt' (चोट पहुँचाना)?",
+      "options": [
+        "hurt - hurt",
+        "hurted - hurted",
+        "hart - hart",
+        "hurt - hurted"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'keep' (रखना)?",
+      "options": [
+        "keeped - keeped",
+        "kept - keeped",
+        "kapt - kapt",
+        "kept - kept"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'kneel' (घुटनों के बल बैठना)?",
+      "options": [
+        "kneeled - kneeled",
+        "knelt - knelt",
+        "knet - knet",
+        "knelt - kneeled"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'know' (जानना)?",
+      "options": [
+        "knowed - knowed",
+        "known - knew",
+        "knew - known",
+        "knew - knew"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'lay' (रखना)?",
+      "options": [
+        "laid - laid",
+        "lay - lain",
+        "lied - lied",
+        "layed - layed"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'lead' (नेतृत्व करना)?",
+      "options": [
+        "leaded - leaded",
+        "lad - lad",
+        "led - leaded",
+        "led - led"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'lean' (झुकना)?",
+      "options": [
+        "lein - lein",
+        "leant/leaned - leant/leaned",
+        "lean - lean",
+        "lent - lent"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'leap' (कूदना)?",
+      "options": [
+        "leap - leap",
+        "lapt - lapt",
+        "leapt/leaped - leapt/leaped",
+        "lepted - lepted"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'learn' (सीखना)?",
+      "options": [
+        "learnt/learned - learnt/learned",
+        "larn - larn",
+        "learn - learn",
+        "lornt - lornt"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'leave' (छोड़ना)?",
+      "options": [
+        "leaved - leaved",
+        "lived - lived",
+        "loft - loft",
+        "left - left"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'lend' (उधार देना)?",
+      "options": [
+        "lended - lended",
+        "lent - lent",
+        "land - land",
+        "lent - lended"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'let' (अनुमति देना)?",
+      "options": [
+        "letted - letted",
+        "lat - lat",
+        "let - let",
+        "let - letted"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'lie' (लेटना)?",
+      "options": [
+        "lay - lain",
+        "lied - lied",
+        "laid - laid",
+        "lay - laid"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'light' (जलाना)?",
+      "options": [
+        "light - light",
+        "laught - laught",
+        "litten - litten",
+        "lit/lighted - lit/lighted"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'lose' (खोना)?",
+      "options": [
+        "losed - losed",
+        "lost - lost",
+        "loosed - loosed",
+        "lost - losed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'make' (बनाना)?",
+      "options": [
+        "maked - maked",
+        "mad - mad",
+        "made - made",
+        "maden - maden"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'mean' (अर्थ होना)?",
+      "options": [
+        "meant - meant",
+        "meaned - meaned",
+        "mant - mant",
+        "meant - meaned"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'meet' (मिलना)?",
+      "options": [
+        "meeted - meeted",
+        "met - meeted",
+        "meat - meat",
+        "met - met"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'pay' (भुगतान करना)?",
+      "options": [
+        "payed - payed",
+        "paid - paid",
+        "pad - pad",
+        "paid - payed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'put' (रखना)?",
+      "options": [
+        "putted - putted",
+        "pat - pat",
+        "put - put",
+        "put - putted"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'read' (पढ़ना)?",
+      "options": [
+        "read - read",
+        "readed - readed",
+        "red - red",
+        "rod - rod"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'ride' (सवारी करना)?",
+      "options": [
+        "rided - rided",
+        "ridden - rode",
+        "rode - rode",
+        "rode - ridden"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'ring' (घंटी बजाना)?",
+      "options": [
+        "ringed - ringed",
+        "rang - rung",
+        "rung - rang",
+        "rang - rang"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'rise' (उठना)?",
+      "options": [
+        "raised - raised",
+        "rised - rised",
+        "rose - risen",
+        "razed - razed"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'run' (दौड़ना)?",
+      "options": [
+        "ran - run",
+        "runned - runned",
+        "run - ran",
+        "ran - ran"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'say' (कहना)?",
+      "options": [
+        "sayed - sayed",
+        "sed - sed",
+        "said - sayed",
+        "said - said"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'see' (देखना)?",
+      "options": [
+        "seed - seed",
+        "saw - seen",
+        "sawed - sawed",
+        "seen - saw"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'seek' (खोजना)?",
+      "options": [
+        "seeked - seeked",
+        "seekt - seekt",
+        "sought - sought",
+        "saw - sought"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'sell' (बेचना)?",
+      "options": [
+        "sold - sold",
+        "selled - selled",
+        "saled - saled",
+        "sold - selled"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'send' (भेजना)?",
+      "options": [
+        "sended - sended",
+        "sand - sand",
+        "sent - sended",
+        "sent - sent"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'set' (लगाना/स्थापित करना)?",
+      "options": [
+        "setted - setted",
+        "set - set",
+        "sat - sat",
+        "set - setted"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'shake' (हिलाना)?",
+      "options": [
+        "shaked - shaked",
+        "shaken - shook",
+        "shook - shaken",
+        "shook - shook"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'shine' (चमकना)?",
+      "options": [
+        "shone - shone",
+        "shone - shined",
+        "shane - shone",
+        "shine - shone"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'shoot' (गोली मारना)?",
+      "options": [
+        "shooted - shooted",
+        "shot - shooted",
+        "shote - shot",
+        "shot - shot"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'show' (दिखाना)?",
+      "options": [
+        "shown - showed",
+        "showed - shown",
+        "shew - shown",
+        "show - showed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'shut' (बंद करना)?",
+      "options": [
+        "shutted - shutted",
+        "shat - shat",
+        "shut - shut",
+        "shut - shutted"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'sing' (गाना)?",
+      "options": [
+        "sang - sung",
+        "singed - singed",
+        "sung - sang",
+        "sang - sang"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'sink' (डूबना)?",
+      "options": [
+        "sinked - sinked",
+        "sunk - sank",
+        "sank - sank",
+        "sank - sunk"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'sit' (बैठना)?",
+      "options": [
+        "sitted - sitted",
+        "sat - sat",
+        "set - set",
+        "sat - sitten"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'sleep' (सोना)?",
+      "options": [
+        "sleeped - sleeped",
+        "slapt - slapt",
+        "slept - slept",
+        "slept - sleeped"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'slide' (फिसलना)?",
+      "options": [
+        "slid - slid",
+        "slided - slided",
+        "slod - slod",
+        "slid - slided"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'speak' (बोलना)?",
+      "options": [
+        "speaked - speaked",
+        "spoken - spoke",
+        "spoke - spoke",
+        "spoke - spoken"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'spend' (खर्च करना)?",
+      "options": [
+        "spended - spended",
+        "spent - spent",
+        "spand - spand",
+        "spent - spended"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'spill' (गिराना)?",
+      "options": [
+        "spill - spill",
+        "spalt - spalt",
+        "spilt/spilled - spilt/spilled",
+        "spollen - spollen"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'spin' (घुमाना)?",
+      "options": [
+        "spun - spun",
+        "spinned - spinned",
+        "span - spun",
+        "spun - spinned"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'spread' (फैलाना)?",
+      "options": [
+        "spreaded - spreaded",
+        "sproad - sproad",
+        "spread - spreaded",
+        "spread - spread"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'stand' (खड़ा होना)?",
+      "options": [
+        "standed - standed",
+        "stood - stood",
+        "stod - stod",
+        "stood - standed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'steal' (चोरी करना)?",
+      "options": [
+        "stealed - stealed",
+        "stolen - stole",
+        "stole - stolen",
+        "stole - stole"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'stick' (चिपकाना)?",
+      "options": [
+        "stuck - stuck",
+        "sticked - sticked",
+        "struck - struck",
+        "stack - stuck"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'sting' (डंक मारना)?",
+      "options": [
+        "stinged - stinged",
+        "stang - stung",
+        "stung - stinged",
+        "stung - stung"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'strike' (मारना/हड़ताल करना)?",
+      "options": [
+        "striked - striked",
+        "struck - struck/stricken",
+        "stuck - stuck",
+        "stroked - stroked"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'swear' (कसम खाना)?",
+      "options": [
+        "sweared - sweared",
+        "sworn - swore",
+        "swore - sworn",
+        "swore - swore"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'sweep' (झाड़ू लगाना)?",
+      "options": [
+        "swept - swept",
+        "sweeped - sweeped",
+        "swapt - swapt",
+        "swept - sweeped"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'swim' (तैरना)?",
+      "options": [
+        "swimmed - swimmed",
+        "swum - swam",
+        "swam - swam",
+        "swam - swum"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'swing' (झूलना)?",
+      "options": [
+        "swinged - swinged",
+        "swung - swung",
+        "swang - swung",
+        "swung - swang"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'take' (लेना)?",
+      "options": [
+        "taked - taked",
+        "taken - took",
+        "took - taken",
+        "took - took"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'teach' (पढ़ाना)?",
+      "options": [
+        "taught - taught",
+        "teached - teached",
+        "caught - caught",
+        "tought - tought"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'tear' (फाड़ना)?",
+      "options": [
+        "teared - teared",
+        "torn - tore",
+        "tore - tore",
+        "tore - torn"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'tell' (बताना)?",
+      "options": [
+        "telled - telled",
+        "told - told",
+        "tald - tald",
+        "told - telled"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'think' (सोचना)?",
+      "options": [
+        "thinked - thinked",
+        "thaught - thaught",
+        "thought - thought",
+        "thank - thunk"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'throw' (फेंकना)?",
+      "options": [
+        "threw - thrown",
+        "throwed - throwed",
+        "thrown - threw",
+        "threw - threw"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'understand' (समझना)?",
+      "options": [
+        "understanded - understanded",
+        "understod - understod",
+        "understood - understanded",
+        "understood - understood"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'wake' (जागना)?",
+      "options": [
+        "waked - woke",
+        "woke - woken",
+        "woken - woke",
+        "woke - woke"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "V2 and V3 of 'wear' (पहनना)?",
+      "options": [
+        "weared - weared",
+        "worn - wore",
+        "wore - worn",
+        "wore - wore"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "V2 and V3 of 'weep' (रोना)?",
+      "options": [
+        "wept - wept",
+        "weeped - weeped",
+        "wapt - wapt",
+        "wept - weeped"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "V2 and V3 of 'win' (जीतना)?",
+      "options": [
+        "winned - winned",
+        "wan - wan",
+        "won - winned",
+        "won - won"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "V2 and V3 of 'write' (लिखना)?",
+      "options": [
+        "writed - writed",
+        "wrote - written",
+        "written - wrote",
+        "wrote - wrote"
+      ],
+      "answer": 1
+    }
   ]
 }
