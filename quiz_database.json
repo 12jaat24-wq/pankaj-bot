@@ -8904,5 +8904,287 @@
       ],
       "answer": 0
     }
+  ],
+  "HC_LDC_Be_Main_Verbs": [
+    {
+      "question": "Identify the role of 'is' in: \"The baby is sleeping.\"",
+      "options": [
+        "Main verb (Intransitive)",
+        "Linking verb",
+        "Helping verb",
+        "Transitive verb"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Identify the role of 'is' in: \"He is smart.\"",
+      "options": [
+        "Linking verb",
+        "Modal auxiliary",
+        "Helping verb",
+        "Transitive verb"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Fill in the blank: \"Look! The children are _____ in the park.\"",
+      "options": [
+        "play",
+        "played",
+        "plays",
+        "playing"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Spot the error: \"She (A) / is (B) / write a letter (C) / right now. (D)\"",
+      "options": [
+        "(A)",
+        "(C)",
+        "(B)",
+        "(D)"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following is the V3 (past participle) form of 'Be'?",
+      "options": [
+        "Being",
+        "Been",
+        "Was",
+        "Were"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which of the following is the V-ing (present participle) form of 'Be'?",
+      "options": [
+        "Be",
+        "Been",
+        "Are",
+        "Being"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Fill in the blank: \"The keys _____ on the table yesterday.\"",
+      "options": [
+        "were",
+        "are",
+        "was",
+        "been"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Fill in the blank: \"Please wait; the manager will _____ here soon.\"",
+      "options": [
+        "is",
+        "been",
+        "be",
+        "being"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "She has being absent since Monday.",
+        "She has be absent since Monday.",
+        "She have been absent since Monday.",
+        "She has been absent since Monday."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Fill in the blank: \"The hall is _____ decorated for the event.\"",
+      "options": [
+        "being",
+        "been",
+        "be",
+        "are"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Spot the error: \"My brother (A) / is (B) / very smartly (C) / in maths. (D)\"",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Identify the part of speech of 'smart' in: \"He is smart.\"",
+      "options": [
+        "Adverb",
+        "Adjective",
+        "Noun",
+        "Main verb"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Choose the correct sentence using a noun of identity after 'Be':",
+      "options": [
+        "I am a teacher.",
+        "I am teacher.",
+        "I be a teacher.",
+        "I are a teacher."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "In \"I am a teacher.\", what is the function of 'a teacher'?",
+      "options": [
+        "Direct object",
+        "Prepositional object",
+        "Noun of identity (Complement)",
+        "Adjective"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Fill in the blank (Be + infinitive): \"She is _____ tonight.\"",
+      "options": [
+        "coming",
+        "to come",
+        "to came",
+        "to coming"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Spot the error: \"The minister (A) / was to (B) / attended the meeting (C) / yesterday. (D)\"",
+      "options": [
+        "(A)",
+        "(B)",
+        "(D)",
+        "(C)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Choose the correct English translation of: \"वह आने वाली है।\"",
+      "options": [
+        "She is come.",
+        "She is to comes.",
+        "She is to come.",
+        "She has come."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which of the following is a REGULAR verb (V2/V3 ends in -d/-ed)?",
+      "options": [
+        "Play",
+        "Go",
+        "Write",
+        "Buy"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which of the following is an IRREGULAR verb?",
+      "options": [
+        "Walk",
+        "Open",
+        "Talk",
+        "Cut"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "The news spreaded very quickly.",
+        "He put the file on the desk.",
+        "She cutted the cake neatly.",
+        "I buyed a new notebook."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which pair correctly shows the V2 and V3 forms of a regular verb?",
+      "options": [
+        "Try — tryed, tryed",
+        "Try — tried, tried",
+        "Stop — stoped, stoped",
+        "Love — loveed, loveed"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Spot the error: \"The clerk (A) / has already (B) / wrote the notice (C) / neatly. (D)\"",
+      "options": [
+        "(A)",
+        "(B)",
+        "(D)",
+        "(C)"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "A verb that takes a direct object to complete its meaning is called a/an:",
+      "options": [
+        "Transitive verb",
+        "Intransitive verb",
+        "Helping verb",
+        "Linking verb"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Identify the type of 'need' in: \"I need a notebook.\"",
+      "options": [
+        "Intransitive verb",
+        "Linking verb",
+        "Transitive verb",
+        "Helping verb"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Identify the type of 'sleeping' in: \"The baby is sleeping.\"",
+      "options": [
+        "Transitive verb",
+        "Linking verb",
+        "Modal verb",
+        "Intransitive verb"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which sentence follows: S + I.T.V. + Preposition + Object?",
+      "options": [
+        "The baby is sleeping in the room.",
+        "I need a notebook.",
+        "The baby is sleeping the room.",
+        "The baby is sleeping."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "I need of a notebook.",
+        "I need a notebook.",
+        "I need to a notebook.",
+        "I need for a notebook."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In \"The baby is sleeping in the room.\", what is 'the room'?",
+      "options": [
+        "Direct object of 'sleeping'",
+        "Subject of the sentence",
+        "Object of the preposition 'in'",
+        "Adjective complement"
+      ],
+      "answer": 2
+    }
   ]
 }
