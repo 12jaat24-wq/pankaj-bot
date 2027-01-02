@@ -8682,5 +8682,227 @@
       ],
       "answer": 3
     }
+  ],
+  "HC_LDC_Modals_Primary_Aux": [
+    {
+      "question": "You had better ____ Science.",
+      "options": [
+        "chose",
+        "chosed",
+        "choose",
+        "chosen"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "You must ____ before getting married.",
+      "options": [
+        "succeed",
+        "success",
+        "succeeded",
+        "succeeding"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "You need not ____ to her.",
+      "options": [
+        "to talk",
+        "talked",
+        "talking",
+        "talk"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "You do not need ____ to her.",
+      "options": [
+        "talk",
+        "to talk",
+        "talked",
+        "talking"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Dare he ____ you?",
+      "options": [
+        "to criticise",
+        "criticises",
+        "criticise",
+        "criticised"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Spot the error: (A) He needs not / (B) go to the market / (C) alone today. / (D) No error",
+      "options": [
+        "He needs not",
+        "go to the market",
+        "alone today.",
+        "No error"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Spot the error: (A) You had better / (B) to leave early / (C) to catch the train. / (D) No error",
+      "options": [
+        "You had better",
+        "to catch the train.",
+        "No error",
+        "to leave early"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "I would rather ____ at home than go out in the rain.",
+      "options": [
+        "to stay",
+        "stay",
+        "stayed",
+        "staying"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In 'You do not need to talk to her.', the word 'need' functions as a:",
+      "options": [
+        "Modal Verb",
+        "Noun",
+        "Main Verb",
+        "Adjective"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "In 'Dare he criticise you?', the word 'Dare' functions as a:",
+      "options": [
+        "Helping Verb (Modal)",
+        "Main Verb",
+        "Noun",
+        "Adverb"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "In 'Do you need some help?', what are 'Do' and 'need' respectively?",
+      "options": [
+        "Main Verb & Helping Verb",
+        "Both Main Verbs",
+        "Both Helping Verbs",
+        "Helping Verb & Main Verb"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "She does not ____ me.",
+      "options": [
+        "helps",
+        "help",
+        "helped",
+        "helping"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In 'I do yoga regularly.', the word 'do' is used as a:",
+      "options": [
+        "Helping Verb",
+        "Modal Verb",
+        "Main Verb",
+        "Preposition"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which are the correct singular forms of 'Do' and 'Have' respectively?",
+      "options": [
+        "Does and Has",
+        "Did and Had",
+        "Done and Had",
+        "Do and Have"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "She has ____ her work.",
+      "options": [
+        "complete",
+        "completing",
+        "completes",
+        "completed"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "In 'She has completed her work.', what are 'has' and 'completed' respectively?",
+      "options": [
+        "Main Verb & Helping Verb",
+        "Helping Verb & Main Verb",
+        "Both Main Verbs",
+        "Modal Verb & Main Verb"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In 'Would you like to have some coffee?', the word 'have' is a Main Verb meaning:",
+      "options": [
+        "Possess",
+        "Organize",
+        "Drink",
+        "Experience"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "In 'I have a party tonight.', the word 'have' is a Main Verb meaning:",
+      "options": [
+        "Organize",
+        "Drink",
+        "Eat",
+        "Possess"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Choose the grammatically CORRECT sentence:",
+      "options": [
+        "I am having a car.",
+        "She is having a son.",
+        "He is having a new bike.",
+        "We are having fun in Kashmir."
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Spot the error: (A) She does not / (B) dares to / (C) oppose her boss. / (D) No error",
+      "options": [
+        "She does not",
+        "dares to",
+        "oppose her boss.",
+        "No error"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "He ____ to respect his elders.",
+      "options": [
+        "should",
+        "must",
+        "ought",
+        "may"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "She ____ to work very hard to clear the exam.",
+      "options": [
+        "needs",
+        "need",
+        "must",
+        "should"
+      ],
+      "answer": 0
+    }
   ]
 }
