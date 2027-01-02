@@ -6718,5 +6718,1007 @@
       ],
       "answer": 1
     }
+  ],
+  "VIPM_Regular_Verbs_1_to_100": [
+    {
+      "question": "Hindi meaning of 'accept'?",
+      "options": [
+        "जोड़ना",
+        "स्वीकार करना",
+        "पूछना",
+        "पकाना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'achieve'?",
+      "options": [
+        "सेंकना",
+        "बचना",
+        "प्राप्त करना",
+        "रोना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'add'?",
+      "options": [
+        "जोड़ना",
+        "खोदना",
+        "उधार लेना",
+        "बंद करना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'admire'?",
+      "options": [
+        "दोष देना",
+        "चढ़ना",
+        "बदलना",
+        "प्रशंसा करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'admit'?",
+      "options": [
+        "बुलाना",
+        "स्वीकार करना",
+        "ढकना",
+        "गिनना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'advise'?",
+      "options": [
+        "हमला करना",
+        "रद्द करना",
+        "सलाह देना",
+        "नाचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'afford'?",
+      "options": [
+        "वहन करना",
+        "सेंकना",
+        "मिलाना",
+        "रोना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'agree'?",
+      "options": [
+        "शिकायत करना",
+        "पार करना",
+        "गिराना",
+        "सहमत होना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'allow'?",
+      "options": [
+        "कमाना",
+        "अनुमति देना",
+        "बंद करना",
+        "मापना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'answer'?",
+      "options": [
+        "गिनना",
+        "चढ़ना",
+        "उत्तर देना",
+        "भरना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'apologize'?",
+      "options": [
+        "माफ़ी माँगना",
+        "ले जाना",
+        "संग्रह करना",
+        "कूदना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'appear'?",
+      "options": [
+        "छिपाना",
+        "पहुंचाना",
+        "विभाजित करना",
+        "प्रकट होना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'applaud'?",
+      "options": [
+        "बदलना",
+        "तालियाँ बजाना",
+        "नकल करना",
+        "डरना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'appreciate'?",
+      "options": [
+        "धोना",
+        "संदेश देना",
+        "सराहना करना",
+        "कूदना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'approve'?",
+      "options": [
+        "मंजूरी देना",
+        "पकाना",
+        "चूकना",
+        "लौटना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'arrange'?",
+      "options": [
+        "हमला करना",
+        "रोना",
+        "उधार लेना",
+        "व्यवस्था करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'arrive'?",
+      "options": [
+        "बदलना",
+        "पहुँचना",
+        "ढकना",
+        "पूछना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'ask'?",
+      "options": [
+        "बुलाना",
+        "कमाना",
+        "पूछना",
+        "भरना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'assist'?",
+      "options": [
+        "सहायता करना",
+        "दोष देना",
+        "रद्द करना",
+        "चढ़ना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'attach'?",
+      "options": [
+        "पार करना",
+        "नष्ट करना",
+        "कमाना",
+        "संलग्न करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'attack'?",
+      "options": [
+        "प्रशंसा करना",
+        "हमला करना",
+        "सेंकना",
+        "साफ करना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'attempt'?",
+      "options": [
+        "नकल करना",
+        "गिनना",
+        "प्रयास करना",
+        "बंद करना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'attend'?",
+      "options": [
+        "शामिल होना",
+        "गिराना",
+        "रोना",
+        "उधार लेना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'avoid'?",
+      "options": [
+        "चढ़ना",
+        "बनाना",
+        "भरना",
+        "बचना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'bake'?",
+      "options": [
+        "नाचना",
+        "सेंकना",
+        "खटखटाना",
+        "रंगना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'balance'?",
+      "options": [
+        "हमला करना",
+        "पूछना",
+        "संतुलन बनाना",
+        "संदेश देना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'believe'?",
+      "options": [
+        "विश्वास करना",
+        "तुलना करना",
+        "ढकना",
+        "जोड़ना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'belong'?",
+      "options": [
+        "बुलाना",
+        "पकाना",
+        "चूकना",
+        "संबंधित होना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'blame'?",
+      "options": [
+        "संग्रह करना",
+        "दोष देना",
+        "बचाना",
+        "खेलना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'blink'?",
+      "options": [
+        "उधार लेना",
+        "चढ़ना",
+        "पलक झपकाना",
+        "कमाना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'borrow'?",
+      "options": [
+        "उधार लेना",
+        "बंद करना",
+        "गिनना",
+        "भरना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'brush'?",
+      "options": [
+        "तुलना करना",
+        "रोना",
+        "नाचना",
+        "ब्रश करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'call'?",
+      "options": [
+        "ढकना",
+        "बुलाना",
+        "गिरना",
+        "कूदना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'cancel'?",
+      "options": [
+        "मिलाना",
+        "कमाना",
+        "रद्द करना",
+        "पकाना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'care'?",
+      "options": [
+        "ख्याल रखना",
+        "हमला करना",
+        "पार करना",
+        "चूकना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'carry'?",
+      "options": [
+        "गिनना",
+        "रोना",
+        "भरना",
+        "ले जाना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'change'?",
+      "options": [
+        "बुलाना",
+        "बदलना",
+        "सेंकना",
+        "उधार लेना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'check'?",
+      "options": [
+        "नाचना",
+        "बंद करना",
+        "जांचना",
+        "कूदना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'clean'?",
+      "options": [
+        "साफ करना",
+        "ढकना",
+        "गिराना",
+        "कमाना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'climb'?",
+      "options": [
+        "पकाना",
+        "रोना",
+        "तुलना करना",
+        "चढ़ना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'close'?",
+      "options": [
+        "खोलना",
+        "बंद करना",
+        "जोड़ना",
+        "भरना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'collect'?",
+      "options": [
+        "नकल करना",
+        "पार करना",
+        "संग्रह करना",
+        "कूदना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'combine'?",
+      "options": [
+        "मिलाना",
+        "रद्द करना",
+        "बुलाना",
+        "चढ़ना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'compare'?",
+      "options": [
+        "पकाना",
+        "रोना",
+        "गिनना",
+        "तुलना करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'complain'?",
+      "options": [
+        "प्रशंसा करना",
+        "शिकायत करना",
+        "सेंकना",
+        "कमाना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'complete'?",
+      "options": [
+        "विभाजित करना",
+        "भरना",
+        "पूरा करना",
+        "बंद करना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'concentrate'?",
+      "options": [
+        "ध्यान केंद्रित करना",
+        "बदलना",
+        "गिराना",
+        "नाचना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'confess'?",
+      "options": [
+        "संदेह करना",
+        "नष्ट करना",
+        "कमाना",
+        "कबूल करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'consider'?",
+      "options": [
+        "रोना",
+        "विचार करना",
+        "पकाना",
+        "भरना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'contain'?",
+      "options": [
+        "ढकना",
+        "पार करना",
+        "समाहित करना",
+        "कूदना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'continue'?",
+      "options": [
+        "जारी रखना",
+        "समाप्त करना",
+        "रोकना",
+        "चढ़ना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'cook'?",
+      "options": [
+        "धोना",
+        "गिनना",
+        "बुलाना",
+        "पकाना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'copy'?",
+      "options": [
+        "बंद करना",
+        "नकल करना",
+        "कमाना",
+        "रोना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'correct'?",
+      "options": [
+        "नष्ट करना",
+        "गिराना",
+        "सुधारना",
+        "नाचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'count'?",
+      "options": [
+        "गिनना",
+        "मापना",
+        "चढ़ना",
+        "भरना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'cover'?",
+      "options": [
+        "खोलना",
+        "पकाना",
+        "जोड़ना",
+        "ढकना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'create'?",
+      "options": [
+        "नष्ट करना",
+        "निर्माण करना",
+        "पार करना",
+        "रोना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'cross'?",
+      "options": [
+        "बुलाना",
+        "कमाना",
+        "पार करना",
+        "बंद करना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'cry'?",
+      "options": [
+        "रोना",
+        "मुस्कुराना",
+        "नाचना",
+        "पकाना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'dance'?",
+      "options": [
+        "रोना",
+        "भरना",
+        "गिनना",
+        "नाचना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'decide'?",
+      "options": [
+        "भूलना",
+        "निर्णय लेना",
+        "ढकना",
+        "चढ़ना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'deliver'?",
+      "options": [
+        "कमाना",
+        "उधार लेना",
+        "पहुंचाना",
+        "बंद करना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'depend'?",
+      "options": [
+        "निर्भर होना",
+        "नकल करना",
+        "सेंकना",
+        "नाचना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'describe'?",
+      "options": [
+        "पार करना",
+        "गिनना",
+        "गिराना",
+        "वर्णन करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'design'?",
+      "options": [
+        "पकाना",
+        "डिज़ाइन करना",
+        "भरना",
+        "रोना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'destroy'?",
+      "options": [
+        "निर्माण करना",
+        "बनाना",
+        "नष्ट करना",
+        "चढ़ना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'divide'?",
+      "options": [
+        "विभाजित करना",
+        "जोड़ना",
+        "मिलाना",
+        "कमाना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'doubt'?",
+      "options": [
+        "विश्वास करना",
+        "पकाना",
+        "नाचना",
+        "संदेह करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'dress'?",
+      "options": [
+        "ढकना",
+        "कपड़े पहनना",
+        "कूदना",
+        "गिनना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'drop'?",
+      "options": [
+        "चढ़ना",
+        "भरना",
+        "गिराना",
+        "बंद करना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'earn'?",
+      "options": [
+        "कमाना",
+        "खर्च करना",
+        "उधार लेना",
+        "रोना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'educate'?",
+      "options": [
+        "नकल करना",
+        "पकाना",
+        "पार करना",
+        "शिक्षा देना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'employ'?",
+      "options": [
+        "नाचना",
+        "नियुक्त करना",
+        "ढकना",
+        "गिनना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'encourage'?",
+      "options": [
+        "दोष देना",
+        "चढ़ना",
+        "प्रोत्साहित करना",
+        "भरना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'end'?",
+      "options": [
+        "समाप्त करना",
+        "शुरू करना",
+        "कमाना",
+        "पकाना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'enjoy'?",
+      "options": [
+        "रोना",
+        "नफरत करना",
+        "संदेश देना",
+        "आनंद लेना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'enter'?",
+      "options": [
+        "पार करना",
+        "प्रवेश करना",
+        "बंद करना",
+        "गिराना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'examine'?",
+      "options": [
+        "पकाना",
+        "नाचना",
+        "जांचना",
+        "ढकना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'explain'?",
+      "options": [
+        "समझाना",
+        "पूछना",
+        "कूदना",
+        "गिनना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'express'?",
+      "options": [
+        "भरना",
+        "कमाना",
+        "चढ़ना",
+        "व्यक्त करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'face'?",
+      "options": [
+        "बंद करना",
+        "सामना करना",
+        "रोना",
+        "उधार लेना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'fail'?",
+      "options": [
+        "पास करना",
+        "पकाना",
+        "असफल होना",
+        "नाचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'fell'?",
+      "options": [
+        "काट गिराना",
+        "जोड़ना",
+        "गिनना",
+        "चढ़ना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'fill'?",
+      "options": [
+        "ढकना",
+        "खोलना",
+        "कमाना",
+        "भरना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'finish'?",
+      "options": [
+        "शुरू करना",
+        "समाप्त करना",
+        "बंद करना",
+        "रोना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'fish'?",
+      "options": [
+        "नाचना",
+        "पकाना",
+        "मछली पकड़ना",
+        "कूदना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'fix'?",
+      "options": [
+        "ठीक करना",
+        "नष्ट करना",
+        "गिराना",
+        "भरना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'follow'?",
+      "options": [
+        "बंद करना",
+        "रोकना",
+        "चढ़ना",
+        "अनुसरण करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'form'?",
+      "options": [
+        "गिनना",
+        "रूप बनाना",
+        "कमाना",
+        "रोना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'found'?",
+      "options": [
+        "नष्ट करना",
+        "पकाना",
+        "स्थापित करना",
+        "नाचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'gather'?",
+      "options": [
+        "इकट्ठा करना",
+        "विभाजित करना",
+        "ढकना",
+        "भरना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'guess'?",
+      "options": [
+        "गिनना",
+        "चढ़ना",
+        "बंद करना",
+        "अनुमान लगाना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'handle'?",
+      "options": [
+        "गिराना",
+        "सँभालना",
+        "कमाना",
+        "कूदना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'happen'?",
+      "options": [
+        "पकाना",
+        "रोना",
+        "घटना",
+        "नाचना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'hate'?",
+      "options": [
+        "नफरत करना",
+        "प्यार करना",
+        "पसंद करना",
+        "भरना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'help'?",
+      "options": [
+        "दोष देना",
+        "नकल करना",
+        "चढ़ना",
+        "मदद करना"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Hindi meaning of 'hope'?",
+      "options": [
+        "नफरत करना",
+        "आशा करना",
+        "बंद करना",
+        "गिनना"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Hindi meaning of 'identify'?",
+      "options": [
+        "कमाना",
+        "पकाना",
+        "पहचानना",
+        "रोना"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Hindi meaning of 'imagine'?",
+      "options": [
+        "कल्पना करना",
+        "ढकना",
+        "कूदना",
+        "नाचना"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Hindi meaning of 'improve'?",
+      "options": [
+        "नष्ट करना",
+        "गिराना",
+        "भरना",
+        "सुधारना"
+      ],
+      "answer": 3
+    }
   ]
 }
